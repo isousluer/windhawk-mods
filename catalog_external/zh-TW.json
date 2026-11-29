@@ -1,5 +1,33 @@
 {
   "mods": {
+    "alembiq-weather-desktop-overlay": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1795929693303,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1795929693303,
+        "users": 0
+      },
+      "metadata": {
+        "author": "alembiq",
+        "compilerOptions": "-ld2d1 -ldwrite -lwininet -luser32 -lgdi32 -lshell32",
+        "description": "Atmospheric effects and live weather forecast visualization for the Windows desktop (Direct2D overlay)",
+        "github": "https://github.com/alembiqspace",
+        "include": [
+          "windhawk.exe"
+        ],
+        "name": "Desktop Weather & Particles Overlay",
+        "version": "3.2.9"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/7933",
+      "source": {
+        "sha256": "97c66a24fb1beccbc6d8155b257f2400e698688be74bb45864f23749190357d9",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/8c7953cecc75504c9328a447b118df7ac7a8527e/mods/alembiq-weather-desktop-overlay.wh.cpp"
+      }
+    },
     "alt-tab-no-repeat": {
       "details": {
         "defaultSorting": 0,
@@ -127,6 +155,35 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/c46642032f14b2366af2d2c916bce1fc57a54027/mods/chrome-pip-customizer.wh.cpp"
       }
     },
+    "classic-charging-animation": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1795929693303,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1795929693303,
+        "users": 0
+      },
+      "metadata": {
+        "author": "mamt104",
+        "compilerOptions": "-lgdiplus -lgdi32 -luser32 -ladvapi32 -ldwmapi -lshell32 -lwtsapi32",
+        "description": "Shows the battery level when you plug in, in the style of the Windows 11 volume and brightness indicators.",
+        "github": "https://github.com/mamt104",
+        "include": [
+          "windhawk.exe"
+        ],
+        "license": "MIT",
+        "name": "Classic Charging Animation",
+        "version": "1.4.3"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8077",
+      "source": {
+        "sha256": "ea67f0f35f3d885b37c1e90804300b6a7d9845b8cdef0d6d3cbef31c9b057624",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/3b4f3934f28e586d4c28f0d7c4bad77330ffc2f9/mods/classic-charging-animation.wh.cpp"
+      }
+    },
     "command-palette-logo": {
       "details": {
         "defaultSorting": 0,
@@ -227,6 +284,38 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/3b6e1a37e85523f28f9d91b4c15cda38d5a3b164/mods/desktop-shortcut-cleaner.wh.cpp"
       }
     },
+    "desktop-shortcut-groups": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1795929693303,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1795929693303,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "skylord",
+        "compilerOptions": "-lcomctl32 -lole32 -loleaut32 -lshell32 -lshlwapi -luuid -lgdi32 -ldwmapi -ladvapi32 -lshcore -ld2d1 -ldwrite",
+        "description": "Group desktop shortcuts into phone-style folders: drag one shortcut onto another with Ctrl+Alt, then open the group in a panel",
+        "github": "https://github.com/skylords-forge",
+        "include": [
+          "explorer.exe"
+        ],
+        "license": "MIT",
+        "name": "Desktop Shortcut Groups",
+        "version": "1.0.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8025",
+      "source": {
+        "sha256": "e156d00e5dcafdedeff0855b2c7bafd39527245e2c751d788cd7b0bf0a8743ae",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/c28c44aa645bfff86ad033428904b47d16af8974/mods/desktop-shortcut-groups.wh.cpp"
+      }
+    },
     "desktop-weather-overlay": {
       "details": {
         "defaultSorting": 0,
@@ -286,6 +375,34 @@
       "source": {
         "sha256": "08016e6bfebd86e4ff0bd16150a1798677bc6ffca509cb4eb17e7fdca5d44b43",
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/b5ff8c1c5e3932db133fce85e2a99b34db5602f3/mods/disable-usb-scan-fix.wh.cpp"
+      }
+    },
+    "drag-n-drop-enhanced": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1795929693303,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1795929693303,
+        "users": 0
+      },
+      "metadata": {
+        "author": "caotu2005",
+        "compilerOptions": "-DWIN32_LEAN_AND_MEAN -ld2d1 -ldwrite -ldwmapi -lgdi32 -luser32 -lshell32 -lshlwapi -lole32 -loleaut32 -lwindowscodecs -luuid -lwinmm -ladvapi32",
+        "description": "Dual macOS & Windows Fluent Drag & Drop Shelf for Files, Images, Text & URLs — with Taskbar Minimized Status Pill, Shake-to-Summon, Edge-Bump & optional Win+V Clipboard History Replacement for Windows 10 & 11.",
+        "github": "https://github.com/caotu2005",
+        "include": [
+          "windhawk.exe"
+        ],
+        "name": "Drag n Drop Enhanced for Windows 10 and 11",
+        "version": "2.0.1.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8057",
+      "source": {
+        "sha256": "bc7de73e76927d4bebe9bb3e0f4839dd4ec43c68d84f053bb627f88b6da7b612",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/d4f968eff01bae998eafc9340a40e63d6136327f/mods/drag-n-drop-enhanced.wh.cpp"
       }
     },
     "dynamic-island-xshelt": {
@@ -637,6 +754,36 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/6dbedd5cbee58eb9afcc1bd2b9bb671fd1aa6fb2/mods/native-audio-router.wh.cpp"
       }
     },
+    "new-menu": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1795929693303,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1795929693303,
+        "users": 0
+      },
+      "metadata": {
+        "author": "isousluer",
+        "compilerOptions": "-ladvapi32 -lshlwapi -lshell32",
+        "description": "Show, hide and add items in the \"New\" submenu of the Explorer context menu",
+        "github": "https://github.com/isousluer",
+        "homepage": "https://github.com/isousluer/new-menu",
+        "include": [
+          "explorer.exe"
+        ],
+        "license": "MIT",
+        "name": "New Menu",
+        "version": "1.0.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8044",
+      "source": {
+        "sha256": "6e2e7a0b30b8b2c42f7854a3e262169397812e7dc9eafbe39a20ebfdcde6753f",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/edf77445e10b8bf406a53f4e0fa8bec4402c9289/mods/new-menu.wh.cpp"
+      }
+    },
     "start-orb": {
       "details": {
         "defaultSorting": 0,
@@ -911,6 +1058,34 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/3b284d718598ae924d4af8f3af3959f4e5c46d47/mods/titlebar-opacity-button.wh.cpp"
       }
     },
+    "tray-icon-smooth": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1795929693303,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1795929693303,
+        "users": 0
+      },
+      "metadata": {
+        "author": "frank",
+        "compilerOptions": "-lcomctl32 -lgdi32 -luser32",
+        "description": "Fixes jagged tray icons by downscaling oversized icons with a high-quality filter (Lanczos 3 / Lanczos 2 / Mitchell / Area)",
+        "github": "https://github.com/franKinyuSKETCH",
+        "include": [
+          "explorer.exe"
+        ],
+        "name": "Smooth Tray Icons",
+        "version": "1.0.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8094",
+      "source": {
+        "sha256": "3f964d6a3c95c3c7cf111c4832703798d2b82d7fa8b0b1b3abb1be05c05de026",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/b842402b69e7a056671087f117bafb66815dfb81/mods/tray-icon-smooth.wh.cpp"
+      }
+    },
     "usb-tray-icon-visibility-override": {
       "details": {
         "defaultSorting": 0,
@@ -919,7 +1094,7 @@
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
-        "updated": 1795845925653,
+        "updated": 1795929693303,
         "users": 0
       },
       "metadata": {
@@ -937,8 +1112,8 @@
       },
       "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8009",
       "source": {
-        "sha256": "5cca5eee7229094482f73b5a1a8c86d9571d31fd6aea5878b166286b94b43068",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/07f7237f8b3ebfad738335bbe18f0c259fb8eb71/mods/usb-tray-icon-visibility-override.wh.cpp"
+        "sha256": "818cf2963f5452404e98ec45af1fed9df5ee0773f79c3c03a0b26a95fe3f5013",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/3504501ffbcbea2729697d53d783cd3cb7365e31/mods/usb-tray-icon-visibility-override.wh.cpp"
       }
     },
     "visible-wallpaper-without-explorer-exe": {
