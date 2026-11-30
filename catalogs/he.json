@@ -655,6 +655,30 @@
         "version": "1.1"
       }
     },
+    "alt-tab-no-repeat": {
+      "details": {
+        "defaultSorting": 9,
+        "published": 1795989740000,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "reviews": 0,
+        "trendingSorting": 0,
+        "updated": 1795989740000,
+        "users": 1
+      },
+      "metadata": {
+        "author": "ElektroGvozd",
+        "compilerOptions": "-luser32 -lshell32",
+        "description": "Disable automatic repetition of Alt+Tab",
+        "github": "https://github.com/ElektroGvozd",
+        "include": [
+          "windhawk.exe"
+        ],
+        "name": "Alt+Tab No Repeat",
+        "version": "1.0"
+      }
+    },
     "alt-tab-per-monitor": {
       "details": {
         "defaultSorting": 289430,
@@ -1511,7 +1535,7 @@
         "ratingUsers": 112,
         "reviews": 0,
         "trendingSorting": 4.883725542924854,
-        "updated": 1795575777000,
+        "updated": 1795989745000,
         "users": 4385
       },
       "metadata": {
@@ -1526,7 +1550,7 @@
         ],
         "license": "MIT",
         "name": "Better Volume Mixer",
-        "version": "1.6.4"
+        "version": "1.6.6"
       }
     },
     "block-smb-quick-access": {
@@ -4826,7 +4850,7 @@
         "ratingUsers": 3,
         "reviews": 0,
         "trendingSorting": 0,
-        "updated": 1792397607000,
+        "updated": 1795986039000,
         "users": 67
       },
       "metadata": {
@@ -4839,7 +4863,7 @@
         ],
         "license": "MIT",
         "name": "Adjustable tray icons padding for Win10 taskbar",
-        "version": "2.0"
+        "version": "2.1"
       }
     },
     "desktop-audio-visualizer": {
@@ -9515,7 +9539,7 @@
         "ratingUsers": 11,
         "reviews": 0,
         "trendingSorting": 2.600130220842056,
-        "updated": 1795331048000,
+        "updated": 1795964457000,
         "users": 132
       },
       "metadata": {
@@ -9532,7 +9556,7 @@
           "ShellExperienceHost.exe"
         ],
         "name": "Floating Taskbar",
-        "version": "2.1.15"
+        "version": "2.1.17"
       }
     },
     "fluent-radial-menu": {
@@ -11879,7 +11903,7 @@
         "ratingUsers": 204,
         "reviews": 0,
         "trendingSorting": 10.706351784903433,
-        "updated": 1793296970000,
+        "updated": 1795950121000,
         "users": 3799
       },
       "metadata": {
@@ -11891,7 +11915,7 @@
           "windhawk.exe"
         ],
         "name": "Magic Pointer",
-        "version": "1.0.4"
+        "version": "1.0.5"
       }
     },
     "magnifier-headless": {
@@ -13226,7 +13250,7 @@
         "ratingUsers": 21,
         "reviews": 0,
         "trendingSorting": 2.1710973486851306,
-        "updated": 1794863087000,
+        "updated": 1795939309000,
         "users": 302
       },
       "metadata": {
@@ -13245,7 +13269,7 @@
           "explorer.exe"
         ],
         "name": "Network Menu Speed Test",
-        "version": "1.0"
+        "version": "1.1"
       }
     },
     "never-auto-expand-explorer-tree-items": {
@@ -15318,7 +15342,7 @@
         "ratingUsers": 21,
         "reviews": 0,
         "trendingSorting": 21.9,
-        "updated": 1795672819000,
+        "updated": 1795943017000,
         "users": 219
       },
       "metadata": {
@@ -15335,7 +15359,7 @@
         ],
         "license": "MIT",
         "name": "Quick Link Menu",
-        "version": "1.1.2"
+        "version": "1.2.2"
       }
     },
     "quick-look": {
@@ -15535,19 +15559,19 @@
         "ratingUsers": 2,
         "reviews": 0,
         "trendingSorting": 0,
-        "updated": 1795381380000,
+        "updated": 1795943023000,
         "users": 58
       },
       "metadata": {
         "author": "Solo_mag",
         "compilerOptions": "-luser32 -lgdi32 -lshell32 -lwtsapi32 -lcomctl32",
-        "description": "Re-renders tray and taskbar button icons when you return to the local screen after a Remote Desktop session with a different scale, so they don't stay blurry",
+        "description": "Re-renders tray and taskbar button icons after a Remote Desktop session with a different scale, or after a program changes the screen resolution and restores it, so they don't stay blurry",
         "github": "https://github.com/Solomag",
         "include": [
           "explorer.exe"
         ],
-        "name": "Sharp Taskbar Icons After Remote Desktop",
-        "version": "1.0"
+        "name": "Sharp Taskbar Icons After Remote Desktop or Resolution Change",
+        "version": "1.1"
       }
     },
     "realtime-cast-shadow-wallpaper": {
@@ -18282,7 +18306,7 @@
         "ratingUsers": 23,
         "reviews": 0,
         "trendingSorting": 0.8532309921598078,
-        "updated": 1794686601000,
+        "updated": 1795943012000,
         "users": 180
       },
       "metadata": {
@@ -18297,8 +18321,8 @@
           "explorer.exe"
         ],
         "license": "MIT",
-        "name": "Taskbar AI Quota",
-        "version": "2.21.2"
+        "name": "Taskbar AI Usage Quota",
+        "version": "2.28.0"
       }
     },
     "taskbar-ai-usage": {
@@ -19925,7 +19949,7 @@
         "ratingUsers": 22,
         "reviews": 0,
         "trendingSorting": 4.702147109660817,
-        "updated": 1795745035000,
+        "updated": 1795943028000,
         "users": 447
       },
       "metadata": {
@@ -19939,7 +19963,7 @@
         ],
         "license": "MIT",
         "name": "Taskbar Live HUD",
-        "version": "1.2.2"
+        "version": "1.2.3"
       }
     },
     "taskbar-margin": {
@@ -20006,7 +20030,7 @@
         "ratingUsers": 14,
         "reviews": 1,
         "trendingSorting": 0,
-        "updated": 1795395878000,
+        "updated": 1795964462000,
         "users": 64
       },
       "metadata": {
@@ -20021,7 +20045,7 @@
           "explorer.exe"
         ],
         "name": "Taskbar Mini Folders",
-        "version": "1.1.0"
+        "version": "1.2.0"
       }
     },
     "taskbar-multi-tray": {
@@ -20968,7 +20992,7 @@
         "ratingUsers": 65,
         "reviews": 0,
         "trendingSorting": 0.4111267174726865,
-        "updated": 1794686607000,
+        "updated": 1795989750000,
         "users": 770
       },
       "metadata": {
@@ -20984,7 +21008,7 @@
         ],
         "license": "GPL-3.0",
         "name": "Taskbar Thumbnail Stats",
-        "version": "1.8"
+        "version": "1.9"
       }
     },
     "taskbar-thumbnails": {
@@ -21363,7 +21387,7 @@
         "ratingUsers": 8,
         "reviews": 0,
         "trendingSorting": 0,
-        "updated": 1795024884000,
+        "updated": 1795820645000,
         "users": 56
       },
       "metadata": {
@@ -21381,7 +21405,7 @@
         ],
         "license": "GPL-3.0",
         "name": "Taskbar Zones",
-        "version": "1.0.2"
+        "version": "1.0.3"
       }
     },
     "taskmgr-esc": {
@@ -21549,20 +21573,20 @@
         "ratingUsers": 4,
         "reviews": 0,
         "trendingSorting": 0,
-        "updated": 1795280554000,
+        "updated": 1795874541000,
         "users": 28
       },
       "metadata": {
         "author": "rockinggreninja-bot",
-        "compilerOptions": "-lole32 -loleaut32 -lgdi32 -luser32 -luiautomationcore -lshcore",
-        "description": "Change selected text with five case modes and customizable keyboard shortcuts.",
+        "compilerOptions": "-lgdi32 -luser32 -ladvapi32 -lshell32",
+        "description": "Change the case of selected text in any app: Title Case, Sentence case, UPPERCASE, lowercase, tOGGLE cASE",
         "github": "https://github.com/rockinggreninja-bot",
         "include": [
           "windhawk.exe"
         ],
         "license": "MIT",
         "name": "Text Capitalization",
-        "version": "0.3.1"
+        "version": "0.3.13"
       }
     },
     "text-replace": {
@@ -22378,7 +22402,7 @@
         "ratingUsers": 12,
         "reviews": 0,
         "trendingSorting": 26.6,
-        "updated": 1795730548000,
+        "updated": 1795939315000,
         "users": 266
       },
       "metadata": {
@@ -22386,17 +22410,19 @@
           "x86-64"
         ],
         "author": "Luiz Bizzio",
-        "compilerOptions": "-ladvapi32 -lole32 -loleaut32 -lruntimeobject -lmsi -lshell32 -luser32 -luuid -lversion -lwintrust -lcrypt32",
-        "description": "Uninstall desktop apps directly from Start without opening Settings or Control Panel.",
+        "compilerOptions": "-ladvapi32 -lole32 -loleaut32 -lruntimeobject -lmsi -lshell32 -luser32 -luuid -lversion -lwintrust -lcrypt32 -lcomctl32 -ldwmapi -lgdi32 -lgdiplus",
+        "description": "Uninstall desktop apps directly from Start and Search without opening Settings or Control Panel.",
         "donateUrl": "https://github.com/sponsors/luizbizzio",
         "github": "https://github.com/luizbizzio",
         "homepage": "https://github.com/luizbizzio/uninstall-here",
         "include": [
-          "StartMenuExperienceHost.exe"
+          "StartMenuExperienceHost.exe",
+          "SearchHost.exe",
+          "explorer.exe"
         ],
         "license": "Apache-2.0",
         "name": "Uninstall Here",
-        "version": "1.0.0"
+        "version": "1.1.0"
       }
     },
     "unlock-folder-in-use": {
@@ -22650,7 +22676,7 @@
         "ratingUsers": 40,
         "reviews": 0,
         "trendingSorting": -0.15536001380380127,
-        "updated": 1790193767000,
+        "updated": 1795874546000,
         "users": 679
       },
       "metadata": {
@@ -22664,7 +22690,7 @@
           "windhawk-mod-uiaccess.exe"
         ],
         "name": "Virtual Desktop Helper",
-        "version": "2.5.0"
+        "version": "2.6.0"
       }
     },
     "virtual-desktop-hotkey-cycle": {
@@ -26012,7 +26038,7 @@
         "ratingUsers": 29,
         "reviews": 0,
         "trendingSorting": 1.1279301348628392,
-        "updated": 1789928524000,
+        "updated": 1795939321000,
         "users": 671
       },
       "metadata": {
@@ -26026,7 +26052,7 @@
         ],
         "license": "MIT",
         "name": "WinDraw - Screen Inking & Annotation",
-        "version": "1.0.0"
+        "version": "1.0.1"
       }
     },
     "winduo": {
@@ -26565,7 +26591,7 @@
         "ratingUsers": 3,
         "reviews": 0,
         "trendingSorting": 0,
-        "updated": 1795633499000,
+        "updated": 1795964452000,
         "users": 45
       },
       "metadata": {
@@ -26577,7 +26603,7 @@
           "Яндекс Музыка.exe"
         ],
         "name": "Yandex Music Transparency",
-        "version": "1.2.8"
+        "version": "1.2.9"
       }
     },
     "zen-desktop-toggle-icons": {
