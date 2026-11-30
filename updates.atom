@@ -2,12 +2,472 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://windhawk.net/</id>
     <title>Windhawk Mod Updates</title>
-    <updated>2026-11-29T22:02:30.000Z</updated>
+    <updated>2026-11-30T11:04:28.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://windhawk.net/"/>
     <subtitle>Updates in the official collection of Windhawk mods</subtitle>
     <icon>https://windhawk.net/favicon.ico</icon>
     <rights>Ramen Software</rights>
+    <entry>
+        <title type="html"><![CDATA[Chrome PiP Customizer 1.0.0]]></title>
+        <id>https://windhawk.net/mods/chrome-pip-customizer#064999b80d888f3f18741f91ede262b36663385e</id>
+        <link href="https://windhawk.net/mods/chrome-pip-customizer"/>
+        <updated>2026-11-30T11:04:28.000Z</updated>
+        <content type="html"><![CDATA[<h1>Chrome PiP Customizer</h1>
+<p>Customizes the video picture-in-picture (PiP) window of Google Chrome.</p>
+<p><img src="https://raw.githubusercontent.com/DanRotaru/windhawk-mods/master/chrome-pip-customizer/screenshots/main.webp" alt="Chrome PiP Customizer"></p>
+<ul>
+<li><strong>Hover shading</strong>: remove the dark overlay that dims the video while the
+pointer is over the window, and the dark gradients at the top and bottom.</li>
+<li><strong>Playback controls position</strong>: keep the 10-second back, play/pause and
+10-second forward buttons in the center, move them to the bottom left,
+bottom center or bottom right, or put them left or right of the progress
+bar. Everything can also go on one row with the progress bar.</li>
+<li><strong>Play/pause button style</strong>: transparent with a light circle on hover (like
+the close button), a subtle or dark circle, or Chrome's own style.</li>
+<li><strong>Full screen button</strong>: left of the volume button, like double-clicking the
+video.</li>
+<li><strong>Pin button</strong>: keeps the window above other windows, or lets them cover it.
+Every PiP window opens pinned.</li>
+<li><strong>Mouse</strong>: click the video to play/pause (dragging still moves the window),
+double-click for full screen (a pinned window is unpinned until full screen
+ends), and close the window with a middle click or Ctrl+click.</li>
+<li><strong>When closing</strong>: one behavior for every way of closing the window: pause
+the video, keep it playing, or go back to its tab.</li>
+<li><strong>Remove the size limits</strong> of the window.</li>
+<li><strong>Full screen without border</strong>: optionally remove the window's 1 px border
+and rounded corners while in full screen.</li>
+<li><strong>Crop button</strong>: in full screen, enlarges the video to fill the screen,
+cutting off its edges, so there are no black bars.</li>
+<li><strong>Site name</strong>: show or hide the site name and its icon in the top left
+corner, or show the tab title instead.</li>
+<li><strong>Hide controls</strong>: hide the minimize, back to tab, close, volume, live
+caption, play/pause, seek, previous/next track buttons, the progress bar and
+the time.</li>
+</ul>
+<h2>Notes</h2>
+<p>Changes apply the next time the pointer moves over an open PiP window. After
+turning off the pin button or disabling the mod, reopen the PiP window to get
+Chrome's minimize button and layout back.</p>
+<p>Only the video PiP window is changed (the one opened by Chrome's own
+picture-in-picture button). Document PiP windows that websites build
+themselves are regular web pages and are not affected.</p>
+<p>The mod hooks functions in <code>chrome.dll</code> by their debug symbols. The first
+start on a new Chrome version downloads <code>chrome.dll.pdb</code> (several GB) from
+Google's Chromium symbol server,
+<code>chromium-browser-symsrv.commondatastorage.googleapis.com</code>, unless Windhawk's
+online symbol cache already has it. This can take a while; later starts use
+Windhawk's cache.</p>
+]]></content>
+        <author>
+            <name>DanRotaru</name>
+            <uri>https://github.com/DanRotaru</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fix Google Drive Desktop Icon Refresh 1.0.0]]></title>
+        <id>https://windhawk.net/mods/google-drive-icon-refresh-fix#b46ac7d512c0d6b0cd777d1212b2bb30201e9bb2</id>
+        <link href="https://windhawk.net/mods/google-drive-icon-refresh-fix"/>
+        <updated>2026-11-30T11:04:21.000Z</updated>
+        <content type="html"><![CDATA[<h2>Motivation: Stopping the Icon Flicker</h2>
+<p>Google Drive for Desktop (<code>GoogleDriveFS.exe</code>) has a recurring quirk on Windows 11 where it periodically triggers system-wide Explorer shell refreshes every 30–40 seconds, causing desktop icons to flicker and reload—even when Desktop or User folders are not synced and Stream mode is used.</p>
+<p>Common workarounds such as blocking <code>drivefsext.dll</code> shell extensions or locking <code>HKCU</code> registry permissions either fail to stop the refresh loop or break Drive's context menu (such as the &quot;Available offline&quot; toggle). This mod stops the refresh directly at the source.</p>
+<h2>How it Works</h2>
+<p>Instead of modifying the Windows Registry or disabling shell extensions, this mod intercepts the Win32 Shell notification API that forces Explorer to redraw the desktop:</p>
+<ol>
+<li><strong>Targeted Injection:</strong> Injects exclusively into <code>GoogleDriveFS.exe</code>, leaving <code>explorer.exe</code> and all other system processes untouched.</li>
+<li><strong>API Hooking:</strong> Resolves <code>SHChangeNotify</code> from <code>shell32.dll</code> and installs a lightweight hook via Windhawk.</li>
+<li><strong>Configurable Filtering:</strong> Inspects the <code>wEventId</code> bitmask on every call against a live atomic mask controlled by the mod's settings. Enabled flags (<code>SHCNE_ASSOCCHANGED</code> and/or <code>SHCNE_UPDATEIMAGE</code>) are stripped; if no other event flags remain, the call is dropped, while all other shell notifications pass through normally.</li>
+</ol>
+<h2>Key Features</h2>
+<ul>
+<li><strong>Stops Desktop Flickering:</strong> Eliminates the periodic 30–40 second desktop icon refresh loop.</li>
+<li><strong>Live Toggleable Filters:</strong> Enable or disable <code>SHCNE_ASSOCCHANGED</code> and <code>SHCNE_UPDATEIMAGE</code> filtering individually from the Settings tab without restarting Google Drive.</li>
+<li><strong>Non-Destructive:</strong> Requires no registry hacks, ACL locks, or shell extension blocking.</li>
+<li><strong>Full Drive Functionality:</strong> Preserves Google Drive context menus (&quot;Available offline&quot;), virtual drive access, and sync status overlay badges.</li>
+<li><strong>Zero Explorer Overhead:</strong> Hooks only <code>GoogleDriveFS.exe</code>, keeping <code>explorer.exe</code> clean.</li>
+</ul>
+<h2>Compatibility</h2>
+<ul>
+<li>Works on Windows 10 and Windows 11 (x86, x64, and ARM64).</li>
+<li>Tested with Google Drive for Desktop in Stream mode (with or without offline folders).</li>
+</ul>
+<h2>Limitations</h2>
+<ul>
+<li><strong>Icon Association Updates:</strong> While <code>SHCNE_ASSOCCHANGED</code> and <code>SHCNE_UPDATEIMAGE</code> calls from <code>GoogleDriveFS.exe</code> are suppressed, icon updates for Google file types (<code>.gdoc</code>, <code>.gsheet</code>, etc.) after a major Drive update may require restarting Explorer or temporarily toggling the settings off.</li>
+<li><strong>Scope:</strong> Only intercepts notifications originating from <code>GoogleDriveFS.exe</code>. Icon refreshes caused by other cloud clients or third-party shell extensions are not affected.</li>
+</ul>
+]]></content>
+        <author>
+            <name>osmanonurkoc</name>
+            <uri>https://github.com/osmanonurkoc</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Twinkle Brightness 1.3.0]]></title>
+        <id>https://windhawk.net/mods/twinkle-brightness#4518a79f6bdb423a720d369ed2f80c573ed8f376</id>
+        <link href="https://windhawk.net/mods/twinkle-brightness"/>
+        <updated>2026-11-30T10:02:29.000Z</updated>
+        <content type="html"><![CDATA[<ul>
+<li>New hotkey action &quot;Cycle through levels&quot;: each press goes to the next level of a list such as <code>20, 50, 100</code>, and after the last one back to the first. Combined with the hotkey's display setting, it gives one hotkey per monitor, for example on Stream Deck buttons.</li>
+<li>Turn off a single monitor: from the new &quot;Turn off a display&quot; submenu of the tray menu, or with a &quot;Turn off displays&quot; hotkey whose display setting is filled in. Choosing it again turns the monitor on. It works for DDC/CI monitors, not laptop screens.</li>
+<li>Optional: scroll the mouse wheel over the tray icon to change the brightness. Off by default; set a step in the settings to turn it on.</li>
+<li>Fixed: a hotkey step that waits for fresh monitor levels could run early when a monitor that didn't answer at startup was found.</li>
+</ul>
+]]></content>
+        <author>
+            <name>isousluer</name>
+            <uri>https://github.com/isousluer</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Native Audio Router 0.0.7]]></title>
+        <id>https://windhawk.net/mods/native-audio-router#b80f844c774623af733124656ac5db82d97830fb</id>
+        <link href="https://windhawk.net/mods/native-audio-router"/>
+        <updated>2026-11-30T10:02:24.000Z</updated>
+        <content type="html"><![CDATA[<h1>Native Audio Router</h1>
+<p>Adds an output-device menu to application volume rows in Windows 11 Quick
+Settings. Use a row's arrow to select a device or follow the system default.
+Each pick is the same per-application output setting as Settings &gt; System &gt;
+Sound &gt; Volume mixer: Windows saves it for the current user, and it keeps
+working after the mod is disabled or removed.</p>
+<p>The mod does not route audio and keeps no copy of the selection. It only adds
+a shortcut to the Windows setting, so there is nothing to restore on unload.
+To change a choice, use the same arrow or the Volume mixer page; choose
+&quot;Default&quot; there to follow the system default again. Apps that retain their
+original audio stream may need playback restarted.</p>
+<p><img src="https://raw.githubusercontent.com/KKKKeybird/native-audio-router/main/docs/images/taskbar-output-menu.png" alt="Output device menu in Windows 11 Quick Settings"></p>
+<p>Tested on Windows 11 x64 build 26300.9974 with Windhawk 1.7.3. Windhawk also
+builds this mod for ARM64, but that build has not been run or verified. Not
+tested together with Refined Quick Settings and Sound, which changes the same
+volume rows.</p>
+<h2>中文</h2>
+<p>在任务栏快捷设置的「声音输出」页中，为应用音量行加入设备菜单。通过行尾
+箭头选择设备或跟随系统默认。每次选择写入的就是 Windows 自身的逐应用输出
+设置（与「设置 &gt; 系统 &gt; 声音 &gt; 音量合成器」相同），由 Windows 按当前用户
+保存，模块停用或移除后仍然有效。</p>
+<p>模块不接管音频，也不另存一份选择状态，只是为 Windows 设置提供一个等价的
+快捷入口，因此卸载时没有需要还原的内容。要修改选择，用同一个箭头，或到
+「设置 &gt; 系统 &gt; 声音 &gt; 音量合成器」操作；在那里选择「默认」即可重新跟随
+系统默认。部分应用需要重新开始播放，才能切换现有音频流。</p>
+<p>已在 Windows 11 x64 构建 26300.9974 与 Windhawk 1.7.3 上测试。Windhawk 也会
+为 ARM64 原生构建本模块，但尚未在 ARM64 上运行或验证。未与 Refined Quick
+Settings and Sound 联合测试，该模块会修改同一批音量行。</p>
+<p>See the <a href="https://github.com/KKKKeybird/native-audio-router">project repository</a>
+for source and test status.</p>
+]]></content>
+        <author>
+            <name>KKKKeybird</name>
+            <uri>https://github.com/KKKKeybird</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Disable USB Scan and Fix Dialog Windows 11 1.4]]></title>
+        <id>https://windhawk.net/mods/disable-usb-scan-fix#86f841f4e47eff3b27a0c7e1dcbced1e4c014631</id>
+        <link href="https://windhawk.net/mods/disable-usb-scan-fix"/>
+        <updated>2026-11-30T10:02:18.000Z</updated>
+        <content type="html"><![CDATA[<h1>Disable USB Scan and Fix Dialog Windows 11</h1>
+<p>Suppresses matching USB drive scan and repair notifications without globally
+disabling AutoPlay.</p>
+<p><img src="https://raw.githubusercontent.com/d-p4d-67/Disable-USB-Scan-and-Fix-Dialog-Windows-11/main/Disk_Check_dialog.png" alt="USB Scan and Fix dialog"></p>
+<h2>Features</h2>
+<ul>
+<li>Automatically loads localized warning text from Windows system resources
+(<code>twinui.dll</code>, string ID 9995).</li>
+<li>No manual translation is needed when the corresponding resource is available.</li>
+<li>English and Russian text patterns provide fallback matching.</li>
+<li>Prevents scan dialogs from being opened through suppressed notifications.</li>
+<li>Non-matching notifications are passed through.</li>
+<li>Suppressing the warning may also skip the AutoPlay action for that insertion.</li>
+</ul>
+<h2>Testing</h2>
+<p>Version 1.4 was tested on Windows 11 with Russian, German and French (Luxembourg) language
+settings, including after a Windows restart. On the tested USB drive, the
+warning notification, its associated dialog and automatic opening of File
+Explorer were suppressed. Other notifications continued to work.
+Version 1.4 uses notification filtering only.</p>
+<p><strong>Warning:</strong> This mod hides warnings. It does not repair filesystem errors
+or prevent data loss. Back up important files and check drives manually when needed.</p>
+<hr>
+<h1>Отключение предупреждений о проверке USB-накопителей в Windows 11</h1>
+<p>Мод блокирует соответствующие предупреждения о проверке и исправлении
+USB-накопителей без глобального отключения автозапуска.</p>
+<h2>Возможности</h2>
+<ul>
+<li>Автоматическая загрузка локализованного текста из системных ресурсов Windows
+(<code>twinui.dll</code>, идентификатор строки 9995).</li>
+<li>Ручной перевод не требуется, если соответствующий ресурс доступен.</li>
+<li>Русские и английские шаблоны служат резервом.</li>
+<li>Предотвращает открытие окон проверки через заблокированные уведомления.</li>
+<li>Уведомления, не соответствующие фильтру, пропускаются.</li>
+<li>Блокировка предупреждения может также отменить действие автозапуска при данном подключении.</li>
+</ul>
+<h2>Тестирование</h2>
+<p>Версия 1.4 проверена на Windows 11 с русскими, немецкими и французскими (Люксембург)
+языковыми настройками, в том числе после перезагрузки Windows. На проверенном
+USB-накопителе не появлялись предупреждение, связанное диалоговое окно и
+автоматическое открытие Проводника. Остальные уведомления продолжали работать.
+Версия 1.4 использует только фильтрацию уведомлений.</p>
+<p><strong>Важно:</strong> мод скрывает предупреждения, но не исправляет ошибки файловой
+системы и не предотвращает потерю данных. Сохраняйте резервные копии и при
+необходимости проверяйте накопители вручную.</p>
+]]></content>
+        <author>
+            <name>d-p4d-67</name>
+            <uri>https://github.com/d-p4d-67</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lock Screen Splashes 0.4.6]]></title>
+        <id>https://windhawk.net/mods/lock-screen-splashes#2f10bfd0a84dc0f8ec3c87871065ff9bc22c42ad</id>
+        <link href="https://windhawk.net/mods/lock-screen-splashes"/>
+        <updated>2026-11-30T10:02:12.000Z</updated>
+        <content type="html"><![CDATA[<h1>Lock Screen Splashes</h1>
+<p><img src="https://raw.githubusercontent.com/4tubborn/lock-screen-splashes/main/images/screenshot.png" alt="Screenshot"></p>
+<p>Adds Minecraft-style animated splash texts to the Windows lock screen.</p>
+<h2>Features</h2>
+<ul>
+<li>Randomized splash texts</li>
+<li>Custom splash text list</li>
+<li>External UTF-8 splash text file</li>
+<li>Custom fonts and fallback fonts</li>
+<li>Customizable text color, shadow, rotation, and position</li>
+<li>Configurable pulse animation</li>
+<li>Automatic splash refresh when locking the screen</li>
+</ul>
+<p>The mod preserves the original Windows clock and date.</p>
+<h3>External splash file</h3>
+<p>Since LockApp.exe runs in an AppContainer, it may not
+have permission to read arbitrary files.</p>
+<p>Ensure that the splash file is accessible to the lock
+screen process. Otherwise, the mod will fall back to
+the configured splash text list.</p>
+<p>The file is checked on startup, when settings are saved, and each time the
+lock screen becomes visible. Unchanged files reuse cached splash texts.</p>
+<h2>Compatibility</h2>
+<p>Tested on Windows 11 25H2 (x64).</p>
+<p>After installing new fonts, you may need to sign out of Windows
+and sign back in for them to become available on the lock screen.</p>
+<h2>Credits</h2>
+<p>Developed by 4tubborn with assistance from ChatGPT.</p>
+<p>The implementation is based in part on the following mods:</p>
+<ul>
+<li><a href="https://windhawk.net/mods/lockscreen-datetime-format">Lock Screen Date and Time Format</a> by grn15RenS</li>
+<li><a href="https://windhawk.net/mods/lock-screen-clock-styler">Lock Screen Clock Styler</a> by ali0zdas</li>
+</ul>
+<p>Licensed under GPL-3.0-or-later.</p>
+]]></content>
+        <author>
+            <name>4tubborn</name>
+            <uri>https://github.com/4tubborn</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chrome Acrylic Titlebar 1.0.0]]></title>
+        <id>https://windhawk.net/mods/chrome-acrylic-titlebar#dd8b4574aa7a29152f00022068d3512b54ad8723</id>
+        <link href="https://windhawk.net/mods/chrome-acrylic-titlebar"/>
+        <updated>2026-11-30T08:03:48.000Z</updated>
+        <content type="html"><![CDATA[<h1>Chrome Acrylic Titlebar</h1>
+<p>Lets the Windows 11 Acrylic effect show through the top of Google Chrome.
+The tab strip and the toolbar become see-through and blurred, like the rest of
+a Windows 11 style desktop, while web pages stay exactly as they are.</p>
+<p><img src="https://raw.githubusercontent.com/shiinamachi/wh-chrome-acrylic-titlebar/refs/heads/main/images/chrome-normal.webp" alt="Chrome with Chrome Acrylic Titlebar"></p>
+<p>Incognito windows get a darker tint, so you can still tell them apart:</p>
+<p><img src="https://raw.githubusercontent.com/shiinamachi/wh-chrome-acrylic-titlebar/refs/heads/main/images/chrome-incognito.webp" alt="An incognito window with Chrome Acrylic Titlebar"></p>
+<h2>Requirements</h2>
+<ul>
+<li>Windows 11 22H2 or later, with <strong>Transparency effects</strong> turned on
+(Settings &gt; Personalization &gt; Colors).</li>
+<li>Google Chrome, 64-bit. Tested with Chrome 158.</li>
+</ul>
+<h2>Getting started</h2>
+<p>To find the parts of Chrome it changes, the mod needs Chrome's debug symbols.
+The first time, Windhawk downloads them from Google's symbol server,
+<code>chromium-browser-symsrv.commondatastorage.googleapis.com</code>, which takes a
+while. The request tells the server which Chrome version is installed. You can
+turn this off with the <strong>Download symbols from Google</strong> setting.</p>
+<ol>
+<li>Enable the mod and start Chrome. Chrome opens normally, without the
+effect, while the symbols download in the background (about 1.1 GB).</li>
+<li>Wait a few minutes for the download to finish.</li>
+<li>Fully exit Chrome, including any instance running in the background, and
+start it again. The effect is now applied.</li>
+</ol>
+<p>Later starts apply the effect right away. After each Chrome update, the
+symbols for the new version are downloaded once more, so repeat these steps.</p>
+<p>The symbols take about 6 GB on disk for each Chrome version and are kept in
+Windhawk's Symbols folder (<code>C:\ProgramData\Windhawk\Engine\Symbols</code> for a
+regular install). Symbols for old Chrome versions aren't removed
+automatically; delete their folders to free disk space.</p>
+<p>While the symbols for your Chrome version aren't downloaded yet, Chrome may
+take up to 4 extra seconds to start. If you turn the mod off or update it
+during that first download, Windhawk waits until the download finishes.</p>
+<h2>Settings</h2>
+<h3>Backdrop</h3>
+<p>Default: Acrylic</p>
+<p>The Windows effect shown behind the tab strip. Applies right away.</p>
+<ul>
+<li><strong>Acrylic</strong>: a strong blur of whatever is behind the window.</li>
+<li><strong>Mica Alt</strong>: a darker, subtle tint taken from your wallpaper.</li>
+<li><strong>Mica</strong>: a lighter, subtle tint taken from your wallpaper.</li>
+</ul>
+<h3>Transparent inactive tabs</h3>
+<p>Default: on</p>
+<p>Tabs you're not viewing don't get a background of their own, so the effect
+shows behind them too. The current tab and the tab under the mouse are still
+highlighted. Applies to windows opened after the change.</p>
+<h3>Transparent toolbar</h3>
+<p>Default: on</p>
+<p>Extends the effect to the row with the address bar and to the bookmarks bar.
+Turn it off to keep that row solid. Applies right away.</p>
+<h3>Translucent controls</h3>
+<p>Default: on</p>
+<p>Restyles the controls on top of the effect:</p>
+<ul>
+<li>the address bar becomes translucent, and its site info icon sits on it
+without a separate background;</li>
+<li>the current tab is shown as a soft, light rounded highlight;</li>
+<li>the lines between tabs and the divider next to your profile picture are
+hidden;</li>
+<li>the tab search and new tab buttons only show a background while you hover
+them;</li>
+<li>the &quot;Incognito&quot; label gets the same soft highlight as the current tab.</li>
+</ul>
+<p>While you type in the address bar, it stays solid so it matches the list of
+suggestions below it. Restart Chrome to apply.</p>
+<h3>Incognito tint</h3>
+<p>Default: on</p>
+<p>Adds a dark tint behind the tab strip and toolbar of incognito windows.</p>
+<h3>Hide duplicate Windows caption buttons</h3>
+<p>Default: on</p>
+<p>Once the tab strip is see-through, Windows' own minimize, maximize and close
+buttons would show up behind Chrome's. This hides them. As a side effect, the
+Alt+Space window menu may not open in Chrome windows.</p>
+<h3>Download symbols from Google</h3>
+<p>Default: on</p>
+<p>Lets Windhawk download Chrome's symbols when they aren't on your PC yet. If you
+turn it off, the mod only works with symbols that were already downloaded.
+Restart Chrome to apply.</p>
+<h2>Good to know</h2>
+<ul>
+<li>When a Chrome window isn't focused, Windows shows the backdrop as a plain
+color. It returns when you click the window.</li>
+<li>The tint follows the Windows light or dark mode.</li>
+<li>If you use a Chrome theme with a background image, the image isn't shown
+behind the tab strip; the Windows effect is shown there instead.</li>
+<li>If something looks wrong, disable the mod and restart Chrome to get the
+original look back.</li>
+</ul>
+<h2>Credits</h2>
+<p>Hiding the duplicate caption buttons and loading symbols in the background are
+adapted from <a href="https://windhawk.net/mods/brave-acrylic">Brave Acrylic</a> by
+bardelyne (MIT).</p>
+]]></content>
+        <author>
+            <name>shiinamachi</name>
+            <uri>https://github.com/kentakang</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MultiWM Companion 0.4.0]]></title>
+        <id>https://windhawk.net/mods/multiwm-companion#a5a8fc93846c9f3049104f839ec9bc0bf7825568</id>
+        <link href="https://windhawk.net/mods/multiwm-companion"/>
+        <updated>2026-11-30T07:01:53.000Z</updated>
+        <content type="html"><![CDATA[<p><strong>Compatibility note</strong></p>
+<ul>
+<li><strong>Requires MultiWM 1.17.0.</strong> Update both mods together; Companion 0.3.2
+works only with MultiWM 1.16.1. See the version chart in the mod's readme.</li>
+</ul>
+<p><strong>Changes</strong></p>
+<ul>
+<li><strong>BSP:</strong> new windows open in the right tile across every tile MultiWM tries
+for them, not only the first few. A window that fits none of them is left
+where the app puts it, and MultiWM then moves it.</li>
+</ul>
+<p><strong>Fixes</strong></p>
+<ul>
+<li>Touchpad desktop swipes and Ctrl+Win+Arrow switches are no longer slowed down
+by the companion.</li>
+</ul>
+]]></content>
+        <author>
+            <name>meteoni</name>
+            <uri>https://github.com/Meteoni</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MultiWM 1.17.0]]></title>
+        <id>https://windhawk.net/mods/multiwm#7eeec825a6a705f2e9a24f52a4bf6e8fc10d6dea</id>
+        <link href="https://windhawk.net/mods/multiwm"/>
+        <updated>2026-11-30T07:01:48.000Z</updated>
+        <content type="html"><![CDATA[<p><strong>Compatibility note</strong></p>
+<ul>
+<li><strong>Update MultiWM Companion to 0.4.0 together with this version.</strong> The two mods
+share data in a new format; an older companion gives no placement hints.</li>
+</ul>
+<p><strong>New</strong></p>
+<ul>
+<li><strong>Resize hotkeys work on any window.</strong> Alt+= and Alt+- also grow and shrink
+windows MultiWM doesn't manage, and Alt+0 gives them the default floating
+size, centered.</li>
+</ul>
+<p><strong>Changes</strong></p>
+<ul>
+<li><strong>BSP tries every tile before giving up.</strong> A new window that doesn't fit the
+tile it splits now tries each other tile, nearest the focused tile first (or
+biggest first), in both directions. If none fits, it goes to Overflow like in
+the other layouts, following the Overflow settings, instead of floating.</li>
+<li>When a window floats because no tile can hold it, the toast says whether no
+tile was wide enough or tall enough.</li>
+<li>A hotkey pressed while you drag or resize a window ends that drag if the
+hotkey moves the window's tile, so the change isn't applied twice.</li>
+</ul>
+<p><strong>Fixes and improvements</strong></p>
+<ul>
+<li>A window moved to a desktop that uses the Floating layout returns to its
+floating frame, even when the desktop switch lands after the move (for
+example, Virtual Desktop Helper's animated move with Follow Moved Window). It
+used to keep the tile it had on the other desktop.</li>
+<li>Fewer shell queries while windows appear and desktops switch.</li>
+<li>Minor bug fixes and improvements.</li>
+</ul>
+]]></content>
+        <author>
+            <name>meteoni</name>
+            <uri>https://github.com/Meteoni</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Taskbar Icon Separators 1.0.34]]></title>
+        <id>https://windhawk.net/mods/taskbar-icon-separators#20cc58a8cc48e5c4ccdd586652b3dc03de9221cf</id>
+        <link href="https://windhawk.net/mods/taskbar-icon-separators"/>
+        <updated>2026-11-30T07:01:41.000Z</updated>
+        <content type="html"><![CDATA[<ul>
+<li>Separators that are still pinned after Explorer restarts or crashes are no longer pinned again at startup, and the startup pass now waits until the taskbar has loaded its pins.</li>
+<li>Leftover copies of separator shortcuts that Windows no longer uses are removed from the taskbar pin folder. A copy is removed only if it was made from one of the mod's separators and Windows reports that no pin uses it.</li>
+<li>A newly added separator that is dragged and dropped back in place is now anchored there, so its &quot;Drag to anchor&quot; guide closes (#8088, thanks @franKinyuSKETCH).</li>
+<li>The README is shorter and explains how separators persist and how to remove them.</li>
+</ul>
+]]></content>
+        <author>
+            <name>meteoni</name>
+            <uri>https://github.com/Meteoni</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Borderless Fullscreen 1.3.0]]></title>
+        <id>https://windhawk.net/mods/borderless-fullscreen#60f420b3e6cd027755dbc61b6387cf02f4ec709d</id>
+        <link href="https://windhawk.net/mods/borderless-fullscreen"/>
+        <updated>2026-11-30T07:01:36.000Z</updated>
+        <content type="html"><![CDATA[<ul>
+<li>New: App/game names can be copied using a keyboard shortcut (customizable)</li>
+</ul>
+]]></content>
+        <author>
+            <name>TomberWolf</name>
+            <uri>https://github.com/TomberWolf</uri>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Taskbar Thumbnail Stats 1.9]]></title>
         <id>https://windhawk.net/mods/taskbar-thumbnail-stats#95d58252e5f678acb6b6f2facbc71ef159d2a147</id>
@@ -153,239 +613,6 @@ Disabling the option restores the opacity value from the settings.</li>
         <author>
             <name>Lemon</name>
             <uri>https://github.com/its-lemon</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sharp Taskbar Icons After Remote Desktop or Resolution Change 1.1]]></title>
-        <id>https://windhawk.net/mods/rdp-icon-refresh#c1d4bb469342c36888d30d94f23140dce00a7b92</id>
-        <link href="https://windhawk.net/mods/rdp-icon-refresh"/>
-        <updated>2026-11-29T09:03:43.000Z</updated>
-        <content type="html"><![CDATA[<ul>
-<li>Also refresh the tray and taskbar button icons after a program changes the screen resolution and restores it (any resolution), not only after Remote Desktop. It waits while a full-screen application runs and is ignored during a remote session. New setting &quot;Refresh after the screen resolution changes&quot; (on by default).</li>
-<li>The log line now includes the screen size.</li>
-</ul>
-]]></content>
-        <author>
-            <name>Solo_mag</name>
-            <uri>https://github.com/Solomag</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Quick Link Menu 1.2.2]]></title>
-        <id>https://windhawk.net/mods/quick-link-menu#03b2455ca15032983a6b9aecd6dac58c343691fe</id>
-        <link href="https://windhawk.net/mods/quick-link-menu"/>
-        <updated>2026-11-29T09:03:37.000Z</updated>
-        <content type="html"><![CDATA[<ul>
-<li>Adds optional Quick launch keys using the underlined letters assigned by Windows.</li>
-<li>Fixes submenus that could remain visible after closing Win+X, including submenus that finish opening as the menu closes.</li>
-<li>Releases the submenu cleanup queue when the taskbar window is destroyed or the mod unloads.</li>
-</ul>
-]]></content>
-        <author>
-            <name>CTravkin</name>
-            <uri>https://github.com/CTravkin</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Taskbar AI Usage Quota 2.28.0]]></title>
-        <id>https://windhawk.net/mods/taskbar-ai-quota#d1352416b601121a8f682376f0955e539a7ed243</id>
-        <link href="https://windhawk.net/mods/taskbar-ai-quota"/>
-        <updated>2026-11-29T09:03:32.000Z</updated>
-        <content type="html"><![CDATA[<p><strong>Pace and projections</strong></p>
-<ul>
-<li>Add a Work days only setting that counts pace and projections of weekly and monthly quotas over your work days.</li>
-<li>Improve the projection line to read &quot;At this rate&quot;, keeping it on one line in more languages.</li>
-</ul>
-<p><strong>Details flyout</strong></p>
-<ul>
-<li>Add time span settings for the flyout's weekly and monthly charts; pointing at a quota row now zooms its chart to 24 hours each side of now.</li>
-<li>Fix the first click on the flyout's buttons only closing it while another window was active.</li>
-<li>Fix the flyout's sign-in hint to point at the account instead of its bars.</li>
-<li>Fix the details flyout opening off the screen on top taskbars with the new taskbar layout of Windows 11 26H2 (26300.10075).</li>
-</ul>
-<p><strong>Accounts</strong></p>
-<ul>
-<li>Add polling of hidden accounts at their own interval, every hour by default.</li>
-<li>Add each account's usage and time to reset to the Accounts page, hidden accounts included, and its usage to the Show on taskbar menu.</li>
-<li>Fix an account showing the previous sign-in's usage after signing out or signing in again.</li>
-<li>Fix an account with a hidden identity showing nothing on the taskbar when signed out or failing before its first reading.</li>
-<li>Fix rare cases of renaming an account losing or overwriting a stored sign-in.</li>
-</ul>
-<p><strong>Polling</strong></p>
-<ul>
-<li>Improve retries after rate limits that name no wait: they follow the poll interval and back off, instead of retrying every two minutes.</li>
-<li>Improve saving settings the bars don't depend on, such as the poll interval, to leave the taskbar bars in place.</li>
-<li>Fix a due retry sometimes waiting for the next scheduled poll.</li>
-</ul>
-<p><strong>Notifications</strong></p>
-<ul>
-<li>Add a notification when a taskbar quota reaches its limit, in addition to the one at your threshold.</li>
-</ul>
-<p><strong>Usage history</strong></p>
-<ul>
-<li>Improve Anthropic extra usage with a spending limit to draw one budget line that also names the dollars spent.</li>
-<li>Fix usage history leading with the regular weekly quota for accounts that show only the Fable weekly bar.</li>
-</ul>
-<p><strong>Settings</strong></p>
-<ul>
-<li>Improve Settings to show dependent options only while they apply, instead of greying them out.</li>
-</ul>
-<p><strong>Antigravity</strong></p>
-<ul>
-<li>Fix Antigravity reading &quot;not running&quot; while newer app builds run.</li>
-<li>Improve Antigravity's error to say its quota is unavailable when the app runs but can't be read.</li>
-</ul>
-<p>Note: the mod is renamed Taskbar AI Usage Quota; settings and sign-ins carry over. Hidden accounts are now polled, every hour by default; Settings &gt; Behavior &gt; Hidden accounts changes that or turns it off.</p>
-]]></content>
-        <author>
-            <name>Cleroth</name>
-            <uri>https://github.com/Cleroth</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[WinDraw - Screen Inking & Annotation 1.0.1]]></title>
-        <id>https://windhawk.net/mods/windraw#cd50723e9faecdda12619e3f1cae339880db3f6b</id>
-        <link href="https://windhawk.net/mods/windraw"/>
-        <updated>2026-11-29T08:02:01.000Z</updated>
-        <content type="html"><![CDATA[<ul>
-<li>Fixed pen/Wacom tablet touch triggering the radial menu instead of drawing and eliminated start-of-stroke lag by setting <code>MicrosoftTabletPenServiceProperty</code> and handling <code>WM_TABLET_QUERYSYSTEMGESTURESTATUS</code> on the overlay window (while preserving physical barrel-button actions).</li>
-<li>Updated the mod README to document mouse, touch, and pen/stylus support.</li>
-</ul>
-]]></content>
-        <author>
-            <name>ZainYousef</name>
-            <uri>https://github.com/ZainYoussef</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Uninstall Here 1.1.0]]></title>
-        <id>https://windhawk.net/mods/uninstall-here#526a9a1d18237a5577a32853e12bab4cd90506e2</id>
-        <link href="https://windhawk.net/mods/uninstall-here"/>
-        <updated>2026-11-29T08:01:55.000Z</updated>
-        <content type="html"><![CDATA[<ul>
-<li><strong>Search support:</strong> Uninstall Here now works with Start menu search results, from both the right-click menu and the <strong>Options</strong> button.</li>
-<li><strong>New confirmation dialog:</strong> It looks the same from Start and Search, follows the Windows light or dark mode and accent color, and keeps <strong>Cancel</strong> as the default.</li>
-<li><strong>More apps recognized:</strong>
-<ul>
-<li>Start shortcuts of Chromium browsers such as Brave and Chrome, Squirrel apps such as Discord, Java Control Panel pages (including <strong>About Java</strong> and <strong>Check For Updates</strong>), and Git Bash and Git CMD.</li>
-<li>Some apps whose only matching uninstaller is in the same folder as the app. In this case, commands that a launcher registers to remove items it manages, such as Steam games, are ignored.</li>
-<li>Some MSI apps without a registered install folder, when Windows Installer records show that the product installed the app's executable.</li>
-</ul>
-</li>
-<li>Shortcuts with unrecognized arguments, such as web apps, are still handled by Windows.</li>
-</ul>
-<h3>Technical changes</h3>
-<p>The mod now also loads into <code>SearchHost.exe</code> and <code>explorer.exe</code>. Start and Search send the selected shortcut to Explorer over a local named pipe, and Explorer handles the app lookup, confirmation, and uninstaller launch. This is needed because Search runs in a sandbox that can't see every installed app or start an uninstaller properly. Explorer accepts requests only from Start and Search, and the mod installs no hooks in it.</p>
-]]></content>
-        <author>
-            <name>Luiz Bizzio</name>
-            <uri>https://github.com/luizbizzio</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Network Menu Speed Test 1.1]]></title>
-        <id>https://windhawk.net/mods/network-speedtest-native#29af6326d5f223b0eb8ff570caa6aa6d8c9700c4</id>
-        <link href="https://windhawk.net/mods/network-speedtest-native"/>
-        <updated>2026-11-29T08:01:49.000Z</updated>
-        <content type="html"><![CDATA[<ul>
-<li>Flyout texts in 13 Windows display languages with English fallback; the manual <code>language</code> setting is removed.</li>
-<li>New <strong>Data limit per direction</strong> dropdown: 128 MB (minimum), 256 MB, 512 MB (default), 1 GB or Unlimited. The default stays 512 MB per direction.</li>
-<li>Number, date and time formats now follow the Windows regional format.</li>
-<li>Buttons and latency labels size to their translated text.</li>
-<li>The screen reader action and shortcut are localized with the rest of the flyout.</li>
-<li>URLs are no longer written to the mod log.</li>
-</ul>
-]]></content>
-        <author>
-            <name>Alessandro-Vecchio</name>
-            <uri>https://github.com/Alessandro-Vecchio</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Floating Taskbar 2.1.16]]></title>
-        <id>https://windhawk.net/mods/floating-taskbar#3c8f043569ef635470b94b8c7be3ea34b767d6f1</id>
-        <link href="https://windhawk.net/mods/floating-taskbar"/>
-        <updated>2026-11-28T14:02:31.000Z</updated>
-        <content type="html"><![CDATA[<ul>
-<li>Fix partial or clipped taskbar rendering after restarting Windows Explorer by synchronizing click-through regions after XAML layout and handling initial bottom-anchored taskbar sizing.</li>
-<li>Fix taskbar area height adjustments not taking effect by restoring the taskbar window height when Explorer recalculates the taskbar frame height, and by re-running height calibration while the taskbar window or its XAML island is still shorter than the configured height.</li>
-</ul>
-]]></content>
-        <author>
-            <name>chaochenzhudian</name>
-            <uri>https://github.com/chaochenzhudian</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Virtual Desktop Helper 2.6.0]]></title>
-        <id>https://windhawk.net/mods/virtual-desktop-helper#83e88597e526b16fe12f18d0b553726550070ad1</id>
-        <link href="https://windhawk.net/mods/virtual-desktop-helper"/>
-        <updated>2026-11-28T14:02:26.000Z</updated>
-        <content type="html"><![CDATA[<ul>
-<li><strong>Move window to previous/next desktop:</strong> new hotkeys with wrap-around, sharing the Move Window modifier and the Maximum Desktops limit. If the current desktop is beyond that limit, Next goes to desktop 1 and Previous goes to the last desktop in range. Follow Moved Window is respected; the keys are unassigned by default.</li>
-<li><strong>Separate pin/unpin:</strong> new optional Unpin key. When set, Pin only pins and Unpin only unpins; when blank, Pin keeps the existing toggle behavior. If the unpin hotkey cannot be registered, Pin keeps toggling.</li>
-<li><strong>Explorer restart recovery:</strong> pin and move operations reconnect to the shell after Explorer restarts.</li>
-<li><strong>Windows 11 23H2 .3085+ support:</strong> added the new interface entry; desktop switching stays instant on this build.</li>
-<li><strong>Desktop switch animation:</strong> new &quot;Animate Desktop Switch&quot; setting (on by default) for Windows 11 24H2/25H2, ignored when Windows animation effects are off. Focus and tracking are restored after the slide finishes.</li>
-<li><strong>Windows version check:</strong> the mod logs a warning when the selected version entry does not match the detected build.</li>
-</ul>
-]]></content>
-        <author>
-            <name>u2x1</name>
-            <uri>https://github.com/u2x1</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Text Capitalization 0.3.13]]></title>
-        <id>https://windhawk.net/mods/text-capitalization#99a0b0a78541f096b8e192e843447571e8fe4cb7</id>
-        <link href="https://windhawk.net/mods/text-capitalization"/>
-        <updated>2026-11-28T14:02:21.000Z</updated>
-        <content type="html"><![CDATA[<ul>
-<li>Shortcuts now accept a letter (A-Z), a digit, F1-F24, or a numeric VK code (decimal or hex).</li>
-<li>Improved Title Case (minor words) and Sentence Case.</li>
-<li>Picker is now more reliable (reused window, no stuck state).</li>
-<li>AltGr no longer triggers shortcuts; missed key-ups no longer leave modifiers stuck.</li>
-<li>Full clipboard snapshot and restore; the pasted text is kept out of clipboard history.</li>
-<li>Console/terminal windows are ignored.</li>
-<li>The four picker-key settings (PreviousModeHotkey, NextModeHotkey, ConfirmModeHotkey, CancelPickerHotkey) were removed; picker keys are now fixed to Up/Down/Enter/Esc.</li>
-</ul>
-]]></content>
-        <author>
-            <name>rockinggreninja-bot</name>
-            <uri>https://github.com/rockinggreninja-bot</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Taskbar Zones 1.0.3]]></title>
-        <id>https://windhawk.net/mods/taskbar-zones#00422e32d01f864fef912325685e5a880c5f3455</id>
-        <link href="https://windhawk.net/mods/taskbar-zones"/>
-        <updated>2026-11-27T23:04:05.000Z</updated>
-        <content type="html"><![CDATA[<ul>
-<li>Fixed compatibility with newer Windows 11 builds where the mod stopped working (tested on build 26300).</li>
-<li>Fixed drag and drop never settling after a drop.</li>
-<li>Fixed apps changing zones when used with &quot;Disable grouping on the taskbar&quot;.</li>
-<li>Windows of the same app now stay next to each other and move together between positions and zones.</li>
-<li>Improved handling of app IDs that change or are briefly unavailable.</li>
-<li>Added separate icon spacing settings for the left and right zones. The default (0) keeps the standard spacing.</li>
-</ul>
-]]></content>
-        <author>
-            <name>Luiz Bizzio</name>
-            <uri>https://github.com/luizbizzio</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Desktop Clock & Weather 1.0.8]]></title>
-        <id>https://windhawk.net/mods/desktop-clock-weather#b7f94ea816d96ae84e77b656a5a741838ab908d4</id>
-        <link href="https://windhawk.net/mods/desktop-clock-weather"/>
-        <updated>2026-11-27T18:03:33.000Z</updated>
-        <content type="html"><![CDATA[<ul>
-<li>README: note that the mod was tested on Windows 10</li>
-</ul>
-]]></content>
-        <author>
-            <name>DineroOne</name>
-            <uri>https://github.com/DineroOne</uri>
         </author>
     </entry>
 </feed>

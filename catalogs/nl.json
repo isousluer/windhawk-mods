@@ -1688,18 +1688,19 @@
         "ratingUsers": 15,
         "reviews": 0,
         "trendingSorting": 0.6208367908157745,
-        "updated": 1782673250000,
+        "updated": 1796022096000,
         "users": 651
       },
       "metadata": {
         "author": "TomberWolf",
+        "compilerOptions": "-lgdi32 -ladvapi32 -ldwmapi",
         "description": "Removes the window border of selected apps/games and resizes them to fill the monitor they're running on (or a fixed size)",
         "github": "https://github.com/TomberWolf",
         "include": [
           "windhawk.exe"
         ],
         "name": "Borderless Fullscreen",
-        "version": "1.2.0"
+        "version": "1.3.0"
       }
     },
     "brave-acrylic": {
@@ -2226,6 +2227,35 @@
         "version": "1.0.4"
       }
     },
+    "chrome-acrylic-titlebar": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796025828000,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "reviews": 0,
+        "trendingSorting": 0,
+        "updated": 1796025828000,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "shiinamachi",
+        "compilerOptions": "-ldwmapi -lshell32",
+        "description": "Show the Windows Acrylic backdrop behind Chrome's tab strip and toolbar",
+        "github": "https://github.com/kentakang",
+        "homepage": "https://github.com/shiinamachi",
+        "include": [
+          "chrome.exe"
+        ],
+        "license": "MIT",
+        "name": "Chrome Acrylic Titlebar",
+        "version": "1.0.0"
+      }
+    },
     "chrome-clear-on-exit-keep-sites": {
       "details": {
         "defaultSorting": 140,
@@ -2355,6 +2385,35 @@
         ],
         "name": "Chrome PiP Alt+Tab Window Hider",
         "twitter": "https://x.com/bcrtvkcs",
+        "version": "1.0.0"
+      }
+    },
+    "chrome-pip-customizer": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796036668000,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "reviews": 0,
+        "trendingSorting": 0,
+        "updated": 1796036668000,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "DanRotaru",
+        "compilerOptions": "-lshell32 -lcomctl32 -ldwmapi",
+        "description": "Customize Chrome's video picture-in-picture window: remove the hover dimming, restyle and move the playback controls, pin the window, click the video to play/pause, double-click for full screen, and hide any button",
+        "donateUrl": "https://buymeacoffee.com/widget/page/danrotaru",
+        "github": "https://github.com/DanRotaru",
+        "homepage": "https://dan13.me/",
+        "include": [
+          "chrome.exe"
+        ],
+        "name": "Chrome PiP Customizer",
         "version": "1.0.0"
       }
     },
@@ -5756,6 +5815,34 @@
         "github": "https://github.com/aubymori",
         "name": "Disable Tray Icons",
         "version": "1.0.0"
+      }
+    },
+    "disable-usb-scan-fix": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796032938000,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "reviews": 0,
+        "trendingSorting": 0,
+        "updated": 1796032938000,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "d-p4d-67",
+        "compilerOptions": "-lruntimeobject -lole32 -loleaut32",
+        "description": "Blocks matching USB drive scan and repair notifications",
+        "github": "https://github.com/d-p4d-67",
+        "homepage": "https://github.com/d-p4d-67/Disable-USB-Scan-and-Fix-Dialog-Windows-11",
+        "include": [
+          "explorer.exe"
+        ],
+        "name": "Disable USB Scan and Fix Dialog Windows 11",
+        "version": "1.4"
       }
     },
     "disable-virtual-desktop-transition": {
@@ -9940,6 +10027,29 @@
         "version": "1.4"
       }
     },
+    "google-drive-icon-refresh-fix": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796036661000,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "reviews": 0,
+        "trendingSorting": 0,
+        "updated": 1796036661000,
+        "users": 0
+      },
+      "metadata": {
+        "author": "osmanonurkoc",
+        "description": "Prevents Google Drive for Desktop from periodically refreshing Windows desktop icons and resetting the icon cache.",
+        "github": "https://github.com/osmanonurkoc",
+        "include": [
+          "GoogleDriveFS.exe"
+        ],
+        "name": "Fix Google Drive Desktop Icon Refresh",
+        "version": "1.0.0"
+      }
+    },
     "gpu-accelerated-explorer-view": {
       "details": {
         "defaultSorting": 29640,
@@ -11559,6 +11669,34 @@
         "version": "1.1.0"
       }
     },
+    "lock-screen-splashes": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796032932000,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "reviews": 0,
+        "trendingSorting": 0,
+        "updated": 1796032932000,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "4tubborn",
+        "compilerOptions": "-lole32 -loleaut32 -lruntimeobject",
+        "description": "Minecraft-style animated splash texts below the lock screen date.",
+        "github": "https://github.com/4tubborn",
+        "include": [
+          "LockApp.exe"
+        ],
+        "license": "GPL-3.0-or-later",
+        "name": "Lock Screen Splashes",
+        "version": "0.4.6"
+      }
+    },
     "lockscreen-datetime-format": {
       "details": {
         "defaultSorting": 23490,
@@ -12826,7 +12964,7 @@
         "ratingUsers": 17,
         "reviews": 1,
         "trendingSorting": 1.3024623068296022,
-        "updated": 1795633505000,
+        "updated": 1796022108000,
         "users": 117
       },
       "metadata": {
@@ -12842,7 +12980,7 @@
         ],
         "license": "MIT",
         "name": "MultiWM",
-        "version": "1.16.1"
+        "version": "1.17.0"
       }
     },
     "multiwm-companion": {
@@ -12854,7 +12992,7 @@
         "ratingUsers": 0,
         "reviews": 0,
         "trendingSorting": 0,
-        "updated": 1795633511000,
+        "updated": 1796022113000,
         "users": 23
       },
       "metadata": {
@@ -12883,7 +13021,7 @@
         ],
         "license": "MIT",
         "name": "MultiWM Companion",
-        "version": "0.3.2"
+        "version": "0.4.0"
       }
     },
     "musicians-toolkit": {
@@ -13014,6 +13152,35 @@
         ],
         "name": "Mutelith",
         "version": "1.0"
+      }
+    },
+    "native-audio-router": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796032944000,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "reviews": 0,
+        "trendingSorting": 0,
+        "updated": 1796032944000,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "KKKKeybird",
+        "compilerOptions": "-lruntimeobject -loleaut32 -lole32",
+        "description": "Choose a Windows output device from each Quick Settings mixer row",
+        "github": "https://github.com/KKKKeybird",
+        "homepage": "https://github.com/KKKKeybird/native-audio-router",
+        "include": [
+          "ShellHost.exe"
+        ],
+        "license": "MIT",
+        "name": "Native Audio Router",
+        "version": "0.0.7"
       }
     },
     "native-brightness": {
@@ -14957,7 +15124,7 @@
         "rating": 10,
         "ratingBreakdown": [4, 3, 8, 13, 242],
         "ratingUsers": 270,
-        "reviews": 2,
+        "reviews": 3,
         "trendingSorting": 19.40130242601814,
         "updated": 1794067242000,
         "users": 8338
@@ -19730,7 +19897,7 @@
         "ratingUsers": 106,
         "reviews": 0,
         "trendingSorting": 0.8138304720553443,
-        "updated": 1788621200000,
+        "updated": 1796022101000,
         "users": 4111
       },
       "metadata": {
@@ -19738,7 +19905,7 @@
           "x86-64"
         ],
         "author": "meteoni",
-        "compilerOptions": "-lole32 -loleaut32 -lruntimeobject -luuid -lshell32 -lpropsys -lshlwapi -lwindowscodecs",
+        "compilerOptions": "-lole32 -loleaut32 -lruntimeobject -luuid -lshell32 -lpropsys -lshlwapi -lwindowscodecs -ladvapi32",
         "description": "Create tracked icon separators with configurable padding on the taskbar.",
         "github": "https://github.com/Meteoni",
         "include": [
@@ -19746,7 +19913,7 @@
         ],
         "license": "GPL-3.0",
         "name": "Taskbar Icon Separators",
-        "version": "1.0.33"
+        "version": "1.0.34"
       }
     },
     "taskbar-icon-size": {
@@ -22265,7 +22432,7 @@
         "ratingUsers": 9,
         "reviews": 0,
         "trendingSorting": 0,
-        "updated": 1795719662000,
+        "updated": 1796032949000,
         "users": 93
       },
       "metadata": {
@@ -22279,7 +22446,7 @@
         ],
         "license": "MIT",
         "name": "Twinkle Brightness",
-        "version": "1.2.0"
+        "version": "1.3.0"
       }
     },
     "two-sided-snapping": {
