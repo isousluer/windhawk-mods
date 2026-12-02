@@ -1,37 +1,5 @@
 {
   "mods": {
-    "ai-balance-manager": {
-      "details": {
-        "defaultSorting": 0,
-        "published": 1796018153433,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
-        "trendingSorting": 0,
-        "updated": 1796018153433,
-        "users": 0
-      },
-      "metadata": {
-        "architecture": [
-          "x86-64"
-        ],
-        "author": "VitalyVolkov87",
-        "compilerOptions": "-DWIN32_LEAN_AND_MEAN -lole32 -loleaut32 -lruntimeobject -lwinhttp -lcrypt32 -lshell32 -lcomctl32 -lgdi32",
-        "description": "Shows remaining AI API credit on the Windows 11 taskbar",
-        "github": "https://github.com/VitalyVolkov87",
-        "include": [
-          "explorer.exe"
-        ],
-        "license": "GPL-3.0",
-        "name": "AI Balance Manager",
-        "version": "1.0.1"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8015",
-      "source": {
-        "sha256": "c59904e3bf10b0b283a3d2ca500ffac3a6435f4fab246db04db7e3a18a4fef0a",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/5af07750d2d95be16afd79d98b91c30c574b5047/mods/ai-balance-manager.wh.cpp"
-      }
-    },
     "alembiq-dice-roll": {
       "details": {
         "defaultSorting": 0,
@@ -62,11 +30,11 @@
     },
     "alembiq-weather-desktop-overlay": {
       "details": {
-        "defaultSorting": 9,
+        "defaultSorting": 10,
         "published": 1796133648853,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
+        "rating": 10,
+        "ratingBreakdown": [0, 0, 0, 0, 1],
+        "ratingUsers": 1,
         "trendingSorting": 0,
         "updated": 1796133648853,
         "users": 1
@@ -121,6 +89,34 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/4da7f69797cfa500e72d037cb55a9c2ae8f6d873/mods/batteryhub-custom-taskbar-integration.wh.cpp"
       }
     },
+    "chromium-predictive-text-fix": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796241344229,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796241344229,
+        "users": 0
+      },
+      "metadata": {
+        "author": "Terru03",
+        "description": "Disables Chromium's TSFHonorAutocorrectOff flag at runtime so Windows physical-keyboard predictive text works across all Chromium, Electron, CEF, WebView2, and Qt WebEngine apps even after updates.",
+        "github": "https://github.com/Terru03",
+        "include": [
+          "*"
+        ],
+        "license": "MIT",
+        "name": "Chromium / Electron Predictive Text Fix",
+        "version": "1.0.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8228",
+      "source": {
+        "sha256": "649a61c7ac003071dbd31106b159adb3426e050f4b3ab97d3dfc692128ed926e",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/2324c47cae4fb32ed51a89b2eaf5c204b797173e/mods/chromium-predictive-text-fix.wh.cpp"
+      }
+    },
     "classic-charging-animation": {
       "details": {
         "defaultSorting": 27,
@@ -148,6 +144,38 @@
       "source": {
         "sha256": "ea67f0f35f3d885b37c1e90804300b6a7d9845b8cdef0d6d3cbef31c9b057624",
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/3b4f3934f28e586d4c28f0d7c4bad77330ffc2f9/mods/classic-charging-animation.wh.cpp"
+      }
+    },
+    "claude-usage-monitor": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796241344229,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796241344229,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "Ran",
+        "compilerOptions": "-lole32 -lgdi32 -luser32 -lshell32 -lgdiplus -ldwmapi",
+        "description": "Shows Claude usage for up to 16 Claude accounts (Free, Pro or Max) on the Windows 11 taskbar, using data from its companion Chrome extension.",
+        "github": "https://github.com/RanR112",
+        "include": [
+          "explorer.exe"
+        ],
+        "license": "MIT",
+        "name": "Claude Usage Monitor",
+        "version": "1.0.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8199",
+      "source": {
+        "sha256": "9e6bc7c97c27ec713148b0dc9b182ae559569dfe3ba33e54fb2b64ff407f17ea",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/04a7e9261f8af64d69dbcf0461b15e58650d9433/mods/claude-usage-monitor.wh.cpp"
       }
     },
     "command-palette-logo": {
@@ -190,7 +218,7 @@
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
-        "updated": 1796133648853,
+        "updated": 1796241344229,
         "users": 0
       },
       "metadata": {
@@ -207,48 +235,51 @@
       },
       "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8095",
       "source": {
-        "sha256": "a47ac75c9c0ac1088ee86e9279e822dec50a6ba80a2336b0a60791f21aa3ff9c",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/cc30580c68137c7e7b924b07ea68339e8c9772cc/mods/desktop-calendar.wh.cpp"
+        "sha256": "557ec195aee0076381e21cfb0cce78ca4f1c17bf66d9338c5411c150b458bc79",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/a550d3fb720d6ed7bca7b63d3ed42da64c018215/mods/desktop-calendar.wh.cpp"
       }
     },
-    "desktop-festive-lights": {
+    "desktop-column-anchor": {
       "details": {
         "defaultSorting": 0,
-        "published": 1796133648853,
+        "published": 1796241344229,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
-        "updated": 1796133648853,
+        "updated": 1796241344229,
         "users": 0
       },
       "metadata": {
-        "author": "mwalker212",
-        "compilerOptions": "-ld2d1 -ld3d11 -ldcomp -ldwmapi -luser32 -lshell32 -lwtsapi32 -lshcore",
-        "description": "Animated festive lights around all monitors, sitting behind desktop icons or on top of all windows.",
-        "github": "https://github.com/mwalker212",
-        "include": [
-          "windhawk.exe"
+        "architecture": [
+          "x86-64"
         ],
-        "name": "Desktop Festive Lights",
-        "version": "1.0.1"
+        "author": "chaochenzhudian",
+        "compilerOptions": "-lole32 -lshell32 -lshlwapi -luuid -lcomctl32",
+        "description": "Anchors newly created desktop files from external apps to a customizable column with overflow direction control, while leaving desktop right-click \"New\" and drag-and-drop placements untouched.",
+        "github": "https://github.com/chaochenzhudian",
+        "include": [
+          "explorer.exe"
+        ],
+        "name": "Desktop Column Anchor",
+        "version": "1.3.1"
       },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8192",
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8150",
       "source": {
-        "sha256": "4f9147499a217453ff0a847685839ce64b690ab38709acb47f361f4f32945973",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/1f58962566271c562bbf4ec24c4bdb5131c3ce4d/mods/desktop-festive-lights.wh.cpp"
+        "sha256": "43b32d1aae6d90c4019acac23814879789b4910adeb1c8b71e2caee322b83cf6",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/1592549b28b76996613fc4f467970a88597dd1af/mods/desktop-column-anchor.wh.cpp"
       }
     },
     "desktop-shortcut-cleaner": {
       "details": {
-        "defaultSorting": 9,
+        "defaultSorting": 18,
         "published": 1795819503497,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1795819503497,
-        "users": 1
+        "users": 2
       },
       "metadata": {
         "architecture": [
@@ -330,6 +361,38 @@
       "source": {
         "sha256": "b235ea6857d078c7f120b8cf868ef8494e1a02e16a4ff0111a8d5d06f7a48c19",
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/4b23515094a8a13273ebccf7a9399aec126cbb9c/mods/desktop-weather-overlay.wh.cpp"
+      }
+    },
+    "dwm-center-titlebar-text": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796241344229,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796241344229,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "SamZong233",
+        "compilerOptions": "-ldwrite",
+        "description": "Centers the window title text in DWM-drawn title bars, like WinCenterTitle / Windows 8",
+        "github": "https://github.com/SamZong233",
+        "homepage": "https://github.com/SamZong233/windhawk-dwm-center-titlebar-text",
+        "include": [
+          "dwm.exe"
+        ],
+        "name": "Center Titlebar Text (DWM)",
+        "version": "1.0.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8224",
+      "source": {
+        "sha256": "b365e922262df9cf9e385946fe267669d38c53b468ef7730bab29dd503ec7d4f",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/a3be034bc75f915b2a5b74453c5dff81bb62a50b/mods/dwm-center-titlebar-text.wh.cpp"
       }
     },
     "dynamic-island-xshelt": {
@@ -423,6 +486,41 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/7ac61b5f8d4662e7bde788e10116690407286c9b/mods/dynamic-taskbar.wh.cpp"
       }
     },
+    "explorer-dim-chrome": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796241344229,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796241344229,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "nebx11",
+        "compilerOptions": "-ladvapi32 -ldwmapi -lgdi32 -lole32 -loleaut32 -lruntimeobject -luxtheme -lversion",
+        "description": "A calmer dark Windows 11: quieter File Explorer, no borders on windows, taskbar flyouts, Start, Search and context menus, compact tray",
+        "github": "https://github.com/nebx11",
+        "include": [
+          "explorer.exe",
+          "StartMenuExperienceHost.exe",
+          "SearchHost.exe",
+          "ShellExperienceHost.exe",
+          "ShellHost.exe"
+        ],
+        "name": "Explorer Dim Chrome",
+        "version": "2.11"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8175",
+      "source": {
+        "sha256": "326141a0039c7ad97d3e5eebcf268d90c052eac451c3e889d9dc3ef18e564a47",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/be04a0f5c7e88447cfbae5ae69961f659fb9e0b5/mods/explorer-dim-chrome.wh.cpp"
+      }
+    },
     "explorer-font-size-changer": {
       "details": {
         "defaultSorting": 0,
@@ -486,74 +584,16 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/d773c379780967b3cda18da5a2f6c996f5b054dd/mods/explorer-mouse-actions-plus.wh.cpp"
       }
     },
-    "explorer-touchpad-swipe-nav": {
-      "details": {
-        "defaultSorting": 0,
-        "published": 1796133648853,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
-        "trendingSorting": 0,
-        "updated": 1796133648853,
-        "users": 0
-      },
-      "metadata": {
-        "author": "Megz",
-        "compilerOptions": "-lhid",
-        "description": "Swipe left/right on the precision touchpad to go Back / Forward in File Explorer",
-        "github": "https://github.com/mmmmegzzzzz",
-        "include": [
-          "windhawk.exe"
-        ],
-        "name": "Explorer Touchpad Swipe Navigation",
-        "version": "1.0"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8149",
-      "source": {
-        "sha256": "e4484468ee224f689fee02f0e4d6766c50728827bee8288a558dce55b2a81467",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/897579aa69a5a82449fe93de14672d13f95c2f4e/mods/explorer-touchpad-swipe-nav.wh.cpp"
-      }
-    },
-    "explorer-tree-nested-indent": {
-      "details": {
-        "defaultSorting": 0,
-        "published": 1796133648853,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
-        "trendingSorting": 0,
-        "updated": 1796133648853,
-        "users": 0
-      },
-      "metadata": {
-        "author": "Ivan Holik",
-        "compilerOptions": "-lcomctl32 -lgdi32",
-        "description": "Sets a custom horizontal indent width (in spaces) and vertical guide lines for nested folders",
-        "github": "https://github.com/vanomuradeli",
-        "homepage": "https://github.com/vanomuradeli/windhawk-mods",
-        "include": [
-          "*"
-        ],
-        "license": "MIT",
-        "name": "Explorer Tree Nested Indent",
-        "version": "1.5.0"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8170",
-      "source": {
-        "sha256": "ebcfe0df0431606e4c841263e59459d0e3666d2db198284654ac96acef8a2e19",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/8e5597c7dc9ce43890c0f5497e15433956e2bd4d/mods/explorer-tree-nested-indent.wh.cpp"
-      }
-    },
     "fast-wallpaper-switcher": {
       "details": {
-        "defaultSorting": 9,
+        "defaultSorting": 18,
         "published": 1796018153433,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796018153433,
-        "users": 1
+        "users": 2
       },
       "metadata": {
         "author": "sarthakaksh",
@@ -576,14 +616,14 @@
     },
     "file-dialog-explorer-folders": {
       "details": {
-        "defaultSorting": 0,
+        "defaultSorting": 27,
         "published": 1796133648853,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796133648853,
-        "users": 0
+        "users": 3
       },
       "metadata": {
         "author": "Mulhamx4",
@@ -602,6 +642,65 @@
       "source": {
         "sha256": "99cc0526ef700c5ee080f4ba379b482570de3caa7586356f85454a1702db8cb4",
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/d04b8561caf261ae854316f41cfccc2cae7f0fe8/mods/file-dialog-explorer-folders.wh.cpp"
+      }
+    },
+    "kde-style-hot-corners": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796241344229,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796241344229,
+        "users": 0
+      },
+      "metadata": {
+        "author": "Soham",
+        "compilerOptions": "-luser32 -lgdi32 -lshell32 -lole32 -loleaut32 -luuid -lshcore",
+        "description": "Trigger actions with animated indicators by resting the pointer in screen corners, inspired by KDE Plasma",
+        "github": "https://github.com/Soham-Barate",
+        "homepage": "https://github.com/Soham-Barate/kde-style-hot-corners",
+        "include": [
+          "windhawk.exe",
+          "explorer.exe"
+        ],
+        "license": "MIT",
+        "name": "KDE-Style Hot Corners",
+        "version": "1.5.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8196",
+      "source": {
+        "sha256": "ba11cec25bdfc48b0439be7d973891e648c5b57e53ff74e6bd919af81f2cec3d",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/064486c1041de1f942b3f62f4f572ca756398435/mods/kde-style-hot-corners.wh.cpp"
+      }
+    },
+    "keyboard-wheel": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796241344229,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796241344229,
+        "users": 0
+      },
+      "metadata": {
+        "author": "rockinggreninja-bot",
+        "description": "Use Alt + Arrow keys for continuous scrolling with automatic momentum.",
+        "github": "https://github.com/rockinggreninja-bot",
+        "include": [
+          "windhawk.exe"
+        ],
+        "license": "MIT",
+        "name": "Keyboard Wheel",
+        "version": "1.4.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8186",
+      "source": {
+        "sha256": "93b546170660bfaf51bf83d44fc0580fbc8df93909e9b5918048a4f54b4fbe92",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/dfb468143406ed968816120f98cfac65368e4155/mods/keyboard-wheel.wh.cpp"
       }
     },
     "lockscreen-background": {
@@ -670,14 +769,14 @@
     },
     "macos-tahoe-minimize": {
       "details": {
-        "defaultSorting": 0,
+        "defaultSorting": 9,
         "published": 1795819503497,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1795819503497,
-        "users": 0
+        "users": 1
       },
       "metadata": {
         "author": "Badalemo",
@@ -754,6 +853,38 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/a75d216fbc6e16e9619b93aa27a360556b378c47/mods/minimal-pattern-wallpapers.wh.cpp"
       }
     },
+    "minimize-everywhere": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796241344229,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796241344229,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "alisonrsrs",
+        "compilerOptions": "-lole32 -luuid -lgdi32 -ldwmapi -lcomctl32",
+        "description": "Create invisible, configurable click zones around your taskbar to show the desktop and restore your windows.",
+        "github": "https://github.com/alisonrsrs",
+        "homepage": "https://github.com/alisonrsrs/minimize-everywhere",
+        "include": [
+          "explorer.exe"
+        ],
+        "name": "Minimize everywhere",
+        "version": "1.10"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8182",
+      "source": {
+        "sha256": "0ca087da3bdba27c02db4404799f95fc03f837742791a002e66270a373458d99",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/e94ad3d284f823ef98311ce3a017b75a23f27a1b/mods/minimize-everywhere.wh.cpp"
+      }
+    },
     "mosaik": {
       "details": {
         "defaultSorting": 0,
@@ -814,68 +945,33 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/edf77445e10b8bf406a53f4e0fa8bec4402c9289/mods/new-menu.wh.cpp"
       }
     },
-    "nvidia-control-panel-dark-mode": {
-      "details": {
-        "defaultSorting": 18,
-        "published": 1796133648853,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
-        "trendingSorting": 0,
-        "updated": 1796133648853,
-        "users": 2
-      },
-      "metadata": {
-        "architecture": [
-          "x86-64"
-        ],
-        "author": "Nottstalgic",
-        "compilerOptions": "-lgdi32 -ldwmapi -lcomctl32 -luxtheme",
-        "description": "Gives the classic NVIDIA Control Panel a dark interface, including its settings pages, menu bar, and tooltips.",
-        "github": "https://github.com/Nottstalgic",
-        "include": [
-          "nvcplui.exe"
-        ],
-        "license": "MIT",
-        "name": "Dark Mode for NVIDIA Control Panel",
-        "version": "1.7"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8195",
-      "source": {
-        "sha256": "0813299c54da20d0953b472a661d42d058562f45771005ae771e2cad0ffeab82",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/7a8e1ae3600b9885cf3c2e5a4b710df4e2ef24ef/mods/nvidia-control-panel-dark-mode.wh.cpp"
-      }
-    },
-    "per-monitor-taskbar-peek": {
+    "pause-on-audio": {
       "details": {
         "defaultSorting": 0,
-        "published": 1796133648853,
+        "published": 1796241344229,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
-        "updated": 1796133648853,
+        "updated": 1796241344229,
         "users": 0
       },
       "metadata": {
-        "architecture": [
-          "x86-64"
-        ],
-        "author": "jon-liss",
-        "compilerOptions": "-ldwmapi -lgdi32",
-        "description": "Hovering a taskbar thumbnail only peeks on the monitor the window is on; other monitors stay untouched",
-        "github": "https://github.com/jon-liss",
+        "author": "pochtaaaa",
+        "compilerOptions": "-lole32 -loleaut32 -lruntimeobject -lshell32",
+        "description": "Automatically pauses your music player when other applications play audio.",
+        "github": "https://github.com/pochtaaaa",
         "include": [
-          "explorer.exe"
+          "windhawk.exe"
         ],
         "license": "MIT",
-        "name": "Per-monitor taskbar Peek",
-        "version": "1.0"
+        "name": "Pause on Audio",
+        "version": "1.0.2"
       },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8173",
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8171",
       "source": {
-        "sha256": "2093ad1e1187922a1ab13c4e27b84e4bb34747526e7aa6fbf89f8163ed331b3a",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/7f1c9c5e016d3e149de42bffac7c8d1f2a0dcef4/mods/per-monitor-taskbar-peek.wh.cpp"
+        "sha256": "acc259b95ebe99bccc9e28de1a8438c1c4b51357286116d72f89b569ed49433c",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/2366035f433f15fe53aee2d5c2795cf327f427fc/mods/pause-on-audio.wh.cpp"
       }
     },
     "power-plans-tray": {
@@ -907,16 +1003,48 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/16532b401093e8db716c4928f2cbcf2b8b71b914/mods/power-plans-tray.wh.cpp"
       }
     },
+    "razer-mouse-control": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796241344229,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796241344229,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "Sewo-98",
+        "compilerOptions": "-lhid -lsetupapi -lole32 -lruntimeobject -lwindowsapp -luser32 -lgdi32 -lgdiplus -ldwmapi -lshcore",
+        "description": "Battery, DPI and polling rate controls for Razer DeathAdder V2 X HyperSpeed",
+        "github": "https://github.com/Sewo-98",
+        "include": [
+          "explorer.exe"
+        ],
+        "license": "GPL-3.0-or-later",
+        "name": "Razer Mouse Control",
+        "version": "0.9.7.2"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8172",
+      "source": {
+        "sha256": "88a71c1764b956719ccbc4c463fffacd66df91e4803ef1c1eeaa84e9766e3c62",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/1e1b6c403eb6ae38320b6902d44e72639f02624c/mods/razer-mouse-control.wh.cpp"
+      }
+    },
     "start-orb": {
       "details": {
-        "defaultSorting": 36,
+        "defaultSorting": 54,
         "published": 1795819503497,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1795819503497,
-        "users": 4
+        "users": 6
       },
       "metadata": {
         "architecture": [
@@ -936,6 +1064,103 @@
       "source": {
         "sha256": "7b5b58b97ecf1090341002d5f4a75c9cad44bd64dce58f36cbb880227b0079db",
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/ea388cccaa71fc4b932dab2ed3477d521fcd7181/mods/start-orb.wh.cpp"
+      }
+    },
+    "start-shutdown-timers": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796241344229,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796241344229,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "DoubleCrunch",
+        "compilerOptions": "-ladvapi32 -lcomctl32 -lole32 -loleaut32 -lruntimeobject -lshell32 -luserenv",
+        "description": "Right-click the Windows 11 Start menu power button to schedule a shutdown.",
+        "github": "https://github.com/Double-Crunch",
+        "include": [
+          "StartMenuExperienceHost.exe",
+          "explorer.exe"
+        ],
+        "name": "Start Menu Shutdown Timers",
+        "version": "1.9"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8178",
+      "source": {
+        "sha256": "9f06c2de5773d39b2ee30554c1cab4d8b9ed64490f8c07f1e5ea26f73bd4e33f",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/db213d7c1a7681cf24bf0f951f42b37edbdbb47d/mods/start-shutdown-timers.wh.cpp"
+      }
+    },
+    "swipe-for-10start": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796241344229,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796241344229,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "amd64"
+        ],
+        "author": "Zhanyuanium",
+        "compilerOptions": "-lole32 -loleaut32 -lruntimeobject -luser32 -lhid -lshell32 -ladvapi32 -ldwmapi -lwinmm",
+        "description": "Touch and pen swipe gestures for ExplorerPatcher's legacy Windows 10 Start menu: pull it out with your finger, drag it back to close, with the same animation on the Windows key.",
+        "github": "https://github.com/Zhanyuanium",
+        "homepage": "https://github.com/Zhanyuanium/swipe-for-10start",
+        "include": [
+          "explorer.exe",
+          "StartMenuExperienceHost.exe"
+        ],
+        "license": "MIT",
+        "name": "Swipe for 10Start",
+        "version": "0.9.3"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/7758",
+      "source": {
+        "sha256": "a2f94430a6eb4b62b08704202bc626c8d2a4bb143b1db1acda8104c7f6f41bf7",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/eeb927f2a0e5c7cc4cb5a8b11500a86443e0d2ac/mods/swipe-for-10start.wh.cpp"
+      }
+    },
+    "taskbar-auto-hide-system-panels": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796241344229,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796241344229,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "Faci Labs",
+        "compilerOptions": "-luser32 -ldwmapi",
+        "description": "Keeps the auto-hidden taskbar shown while the calendar, notifications, quick settings, Widgets or another system panel is open",
+        "github": "https://github.com/FreedomPortal",
+        "include": [
+          "explorer.exe"
+        ],
+        "name": "Taskbar auto-hide: stay up for system panels",
+        "version": "1.2"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8229",
+      "source": {
+        "sha256": "68fee66ac57aab865b406fc6b0f421387d0c611a501531823de55808764ff2bb",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/86af9a1ba23e2b984571cf344997477220ee5f0d/mods/taskbar-auto-hide-system-panels.wh.cpp"
       }
     },
     "taskbar-edge-color-match": {
@@ -1011,7 +1236,7 @@
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
-        "updated": 1795819503497,
+        "updated": 1796241344229,
         "users": 1
       },
       "metadata": {
@@ -1031,8 +1256,8 @@
       },
       "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/7663",
       "source": {
-        "sha256": "27e98c99be5b5a1e5db7bc99d0ee6a1ffb67ac5da7a6d0ce33abc46108f99b1d",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/8931e92915d5e19dee9fc101618ee431fc0ced61/mods/taskbar-keyboard-layout-flag.wh.cpp"
+        "sha256": "f15016991ead336d7c1f8216f26dc37c1ab809af5e6448052baf87c15aaa6542",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/9632d5fbf199229074e45622cbfaa4a928dd67f2/mods/taskbar-keyboard-layout-flag.wh.cpp"
       }
     },
     "taskbar-live-hud-radar-fork": {
@@ -1155,14 +1380,14 @@
     },
     "taskbar-weather-open-meteo": {
       "details": {
-        "defaultSorting": 30,
+        "defaultSorting": 40,
         "published": 1796018153433,
         "rating": 10,
-        "ratingBreakdown": [0, 0, 0, 0, 1],
-        "ratingUsers": 1,
+        "ratingBreakdown": [0, 0, 0, 0, 2],
+        "ratingUsers": 2,
         "trendingSorting": 0,
         "updated": 1796018153433,
-        "users": 3
+        "users": 4
       },
       "metadata": {
         "author": "SH4DOWSIX",
@@ -1242,41 +1467,35 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/3b284d718598ae924d4af8f3af3959f4e5c46d47/mods/titlebar-opacity-button.wh.cpp"
       }
     },
-    "tray-eq": {
+    "tray-icon-end-task": {
       "details": {
-        "defaultSorting": 9,
-        "published": 1796018153433,
+        "defaultSorting": 0,
+        "published": 1796241344229,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
-        "updated": 1796018153433,
-        "users": 1
+        "updated": 1796241344229,
+        "users": 0
       },
       "metadata": {
-        "author": "bacoinz",
-        "compilerOptions": "-lole32 -lcomdlg32 -lshell32 -luuid -ldwmapi -ld2d1 -ldwrite -ladvapi32 -luser32 -lgdi32",
-        "description": "트레이 아이콘, 모니터 보정 파일, Windows 11 아크릴 플라이아웃을 갖춘 시스템 전체 이퀄라이저",
-        "exclude": [
-          "audiodg.exe",
-          "windhawk.exe"
+        "architecture": [
+          "x86-64"
         ],
-        "github": "https://github.com/bacoinz",
-        "homepage": "https://github.com/bacoinz/Windhawk-Tray-EQ",
+        "author": "SammySco",
+        "compilerOptions": "-lshell32",
+        "description": "End the app behind a system tray icon with a modifier + middle click (Ctrl+Shift by default), including icons in the hidden icons flyout",
+        "github": "https://github.com/SammySco",
         "include": [
-          "*"
+          "explorer.exe"
         ],
-        "license": "MIT",
-        "name": "Tray EQ",
+        "name": "Tray icon End task",
         "version": "1.0.0"
       },
-      "metadataEnglish": {
-        "description": "System-wide equalizer with tray icon, monitor-correction file and a Windows 11 acrylic flyout"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8033",
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8243",
       "source": {
-        "sha256": "6012a9067606f0a6c6ef547a17e28ababc36460f3a2712096cb1a2671f132bd9",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/cf79d9c2f763b321d472727c8f7c2989d2b988d0/mods/tray-eq.wh.cpp"
+        "sha256": "89779956a0ac8830b73f0232093a85c7444ceb020e256961452d21fd79a67937",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/a47f56a1b103ad968b60b589231cc297b4267b1b/mods/tray-icon-end-task.wh.cpp"
       }
     },
     "virtual-desktop-wallpaper-switch": {
@@ -1307,34 +1526,6 @@
       "source": {
         "sha256": "d51317225ab6cea7eeab14e27975e1b2fab396cd64b9459d246f47b926807827",
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/38fd119b55773e397468e7cb4dd69b349da7cccf/mods/virtual-desktop-wallpaper-switch.wh.cpp"
-      }
-    },
-    "visible-wallpaper-without-explorer-exe": {
-      "details": {
-        "defaultSorting": 54,
-        "published": 1795819503497,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
-        "trendingSorting": 0,
-        "updated": 1796133648853,
-        "users": 6
-      },
-      "metadata": {
-        "author": "RandomGuy5747",
-        "compilerOptions": "-lgdi32 -lole32 -lshell32 -ladvapi32",
-        "description": "Restores the behavior of Windows 7 and prior where the wallpaper will still be shown even without explorer.exe",
-        "github": "https://github.com/RandomGuy5747",
-        "include": [
-          "windhawk.exe"
-        ],
-        "name": "Visible Wallpaper without explorer.exe",
-        "version": "1.0"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8038",
-      "source": {
-        "sha256": "c5aac06bec8abceffb4ecb6632784f9b05ff7ab2a9d4501f9117523201922b5d",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/97aa5b97ae1c9e2dd5f11a0dc0965518637f1f24/mods/visible-wallpaper-without-explorer-exe.wh.cpp"
       }
     },
     "voicemeeter-auto-output-select": {
@@ -1396,50 +1587,16 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/380e3914cae8d18419fb796b96682ef555f702b7/mods/win10vd-in-win11vd.wh.cpp"
       }
     },
-    "win7-biometric-devices-restorer": {
-      "details": {
-        "defaultSorting": 9,
-        "published": 1795819503497,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
-        "trendingSorting": 0,
-        "updated": 1795819503497,
-        "users": 1
-      },
-      "metadata": {
-        "architecture": [
-          "x86-64"
-        ],
-        "author": "babamohammed",
-        "compilerOptions": "-lwininet -ladvapi32 -lole32 -lshell32",
-        "description": "This mod restores the Windows 7 Biometric Devices Control Panel applet on Windows 10 and Windows 11",
-        "github": "https://github.com/babamohammed2022",
-        "include": [
-          "explorer.exe",
-          "control.exe",
-          "dllhost.exe",
-          "svchost.exe"
-        ],
-        "name": "Windows 7 Biometric Devices Applet Restorer",
-        "version": "1.0.0"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8010",
-      "source": {
-        "sha256": "dbf202ae495d7332c5c0f25177546d6a7346f9de94cd64c6dd5d58537582ce1d",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/be1c6c416f08b3a230b3e14c3703bb42b4190d0a/mods/win7-biometric-devices-restorer.wh.cpp"
-      }
-    },
     "win7-default-programs-applet-restorer": {
       "details": {
-        "defaultSorting": 36,
+        "defaultSorting": 27,
         "published": 1795819503497,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796018153433,
-        "users": 4
+        "users": 3
       },
       "metadata": {
         "architecture": [
@@ -1463,14 +1620,14 @@
     },
     "window-edge-autohide": {
       "details": {
-        "defaultSorting": 9,
+        "defaultSorting": 18,
         "published": 1796018153433,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796018153433,
-        "users": 1
+        "users": 2
       },
       "metadata": {
         "author": "Molko",
@@ -1522,14 +1679,14 @@
     },
     "windows-anytime-upgrade-restorer": {
       "details": {
-        "defaultSorting": 0,
+        "defaultSorting": 9,
         "published": 1796018153433,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796018153433,
-        "users": 0
+        "users": 1
       },
       "metadata": {
         "author": "RandomGuy5747",
