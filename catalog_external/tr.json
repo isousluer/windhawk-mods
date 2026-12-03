@@ -89,34 +89,6 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/4da7f69797cfa500e72d037cb55a9c2ae8f6d873/mods/batteryhub-custom-taskbar-integration.wh.cpp"
       }
     },
-    "chromium-predictive-text-fix": {
-      "details": {
-        "defaultSorting": 0,
-        "published": 1796241344229,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
-        "trendingSorting": 0,
-        "updated": 1796241344229,
-        "users": 0
-      },
-      "metadata": {
-        "author": "Terru03",
-        "description": "Disables Chromium's TSFHonorAutocorrectOff flag at runtime so Windows physical-keyboard predictive text works across all Chromium, Electron, CEF, WebView2, and Qt WebEngine apps even after updates.",
-        "github": "https://github.com/Terru03",
-        "include": [
-          "*"
-        ],
-        "license": "MIT",
-        "name": "Chromium / Electron Predictive Text Fix",
-        "version": "1.0.0"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8228",
-      "source": {
-        "sha256": "649a61c7ac003071dbd31106b159adb3426e050f4b3ab97d3dfc692128ed926e",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/2324c47cae4fb32ed51a89b2eaf5c204b797173e/mods/chromium-predictive-text-fix.wh.cpp"
-      }
-    },
     "classic-charging-animation": {
       "details": {
         "defaultSorting": 27,
@@ -212,14 +184,14 @@
     },
     "desktop-calendar": {
       "details": {
-        "defaultSorting": 0,
+        "defaultSorting": 10,
         "published": 1796018153433,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
+        "rating": 10,
+        "ratingBreakdown": [0, 0, 0, 0, 1],
+        "ratingUsers": 1,
         "trendingSorting": 0,
         "updated": 1796241344229,
-        "users": 0
+        "users": 1
       },
       "metadata": {
         "author": "SharkIT-sys",
@@ -272,14 +244,14 @@
     },
     "desktop-shortcut-cleaner": {
       "details": {
-        "defaultSorting": 18,
+        "defaultSorting": 9,
         "published": 1795819503497,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1795819503497,
-        "users": 2
+        "users": 1
       },
       "metadata": {
         "architecture": [
@@ -363,16 +335,44 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/4b23515094a8a13273ebccf7a9399aec126cbb9c/mods/desktop-weather-overlay.wh.cpp"
       }
     },
-    "dwm-center-titlebar-text": {
+    "double-tap-drag": {
       "details": {
         "defaultSorting": 0,
+        "published": 1796340707941,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796340707941,
+        "users": 0
+      },
+      "metadata": {
+        "author": "Abriham",
+        "compilerOptions": "-lhid -ldwmapi -lwtsapi32",
+        "description": "Tap, tap again and drag with two, three or four fingers to move any window. The tap gesture of Windows is held back until the mod knows if it's a double tap",
+        "github": "https://github.com/abrihamdemisse",
+        "include": [
+          "windhawk.exe"
+        ],
+        "name": "Double Tap Drag",
+        "version": "1.0.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8282",
+      "source": {
+        "sha256": "cdf16be7b17e4d8bf6cd78d6def1502b9f4ad052563f3ccfafe1fc45ba1a8f93",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/f89a7697ef80ccc4e5c17ad8a20368655b466469/mods/double-tap-drag.wh.cpp"
+      }
+    },
+    "dwm-center-titlebar-text": {
+      "details": {
+        "defaultSorting": 18,
         "published": 1796241344229,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796241344229,
-        "users": 0
+        "users": 2
       },
       "metadata": {
         "architecture": [
@@ -486,16 +486,47 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/7ac61b5f8d4662e7bde788e10116690407286c9b/mods/dynamic-taskbar.wh.cpp"
       }
     },
-    "explorer-dim-chrome": {
+    "everything-explorer-search": {
       "details": {
         "defaultSorting": 0,
+        "published": 1796340707941,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796340707941,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "Frixed",
+        "compilerOptions": "-lole32 -loleaut32 -lshell32 -lshlwapi -luuid -lpropsys -ladvapi32 -luser32",
+        "description": "File Explorer's own search box shows Everything results instead of Windows Search",
+        "github": "https://github.com/frixed",
+        "include": [
+          "explorer.exe"
+        ],
+        "name": "Everything Explorer Search",
+        "version": "1.0.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/7963",
+      "source": {
+        "sha256": "42dd985f4c9a99db2c708e9de743ef8b4f49a6464a5d7834d7fb78eb72ba6cd0",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/4814697c153a5cbcad1e45e33e6598a2924555e2/mods/everything-explorer-search.wh.cpp"
+      }
+    },
+    "explorer-dim-chrome": {
+      "details": {
+        "defaultSorting": 9,
         "published": 1796241344229,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796241344229,
-        "users": 0
+        "users": 1
       },
       "metadata": {
         "architecture": [
@@ -553,6 +584,38 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/bf0810bdeda793f19e29b7cd6a4c61cfc13d6efe/mods/explorer-font-size-changer.wh.cpp"
       }
     },
+    "explorer-gallery-photos-launcher": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796340707941,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796340707941,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "Jäkubix",
+        "compilerOptions": "-lole32",
+        "description": "Intercepts Gallery navigation in File Explorer and launches the Microsoft Photos app (ms-photos:) instead.",
+        "github": "https://github.com/jakubix30",
+        "include": [
+          "%SystemRoot%\\explorer.exe"
+        ],
+        "license": "MIT",
+        "name": "Open Photos App instead of Gallery",
+        "version": "2.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/5047",
+      "source": {
+        "sha256": "6221dbcbb75aee39dea6ca6f1d8240578fc61720a07b203a3385ee425ea8abcf",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/a8a810689334eeba4285b577a5b7a8c02835136c/mods/explorer-gallery-photos-launcher.wh.cpp"
+      }
+    },
     "explorer-mouse-actions-plus": {
       "details": {
         "defaultSorting": 0,
@@ -582,6 +645,39 @@
       "source": {
         "sha256": "d74c36ed835d1263befe2cf77bc9c83a7c2a787fd41b119005237bd6b1af8192",
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/d773c379780967b3cda18da5a2f6c996f5b054dd/mods/explorer-mouse-actions-plus.wh.cpp"
+      }
+    },
+    "explorer-video-scrubber": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796340707941,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796340707941,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "HeyOkay",
+        "compilerOptions": "-lole32 -loleaut32 -luuid -lcomctl32 -lgdi32 -lshlwapi -lshell32 -lpsapi -lruntimeobject -lwindowscodecs",
+        "description": "Scrub videos horizontally inside their native Explorer thumbnails. No popup windows.",
+        "github": "https://github.com/HeyOkay",
+        "homepage": "https://github.com/HeyOkay/ExplorerVideoScrubber",
+        "include": [
+          "explorer.exe"
+        ],
+        "license": "MIT",
+        "name": "Explorer Video Scrubber",
+        "version": "0.2.8"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8242",
+      "source": {
+        "sha256": "0c1647f75d98e4a48ac98fd4991484715c09a95ad1160ac2a2fc618feb0d8306",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/aaae8780ca65aa3ba4390bd8d92dd5e6ee806c57/mods/explorer-video-scrubber.wh.cpp"
       }
     },
     "fast-wallpaper-switcher": {
@@ -616,14 +712,14 @@
     },
     "file-dialog-explorer-folders": {
       "details": {
-        "defaultSorting": 27,
+        "defaultSorting": 50,
         "published": 1796133648853,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
+        "rating": 10,
+        "ratingBreakdown": [0, 0, 0, 0, 1],
+        "ratingUsers": 1,
         "trendingSorting": 0,
         "updated": 1796133648853,
-        "users": 3
+        "users": 5
       },
       "metadata": {
         "author": "Mulhamx4",
@@ -675,32 +771,32 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/064486c1041de1f942b3f62f4f572ca756398435/mods/kde-style-hot-corners.wh.cpp"
       }
     },
-    "keyboard-wheel": {
+    "langbar-tray-indicator": {
       "details": {
         "defaultSorting": 0,
-        "published": 1796241344229,
+        "published": 1796340707941,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
-        "updated": 1796241344229,
+        "updated": 1796340707941,
         "users": 0
       },
       "metadata": {
-        "author": "rockinggreninja-bot",
-        "description": "Use Alt + Arrow keys for continuous scrolling with automatic momentum.",
-        "github": "https://github.com/rockinggreninja-bot",
+        "author": "Anixx",
+        "compilerOptions": "-lgdi32 -luser32 -lshell32 -ldwmapi -ladvapi32 -lcomctl32",
+        "description": "Shows the keyboard layout as a tray icon and hides the floating language bar. Left-click on the icon shows the language bar's own language menu.",
+        "github": "https://github.com/Anixx",
         "include": [
-          "windhawk.exe"
+          "ctfmon.exe"
         ],
-        "license": "MIT",
-        "name": "Keyboard Wheel",
-        "version": "1.4.0"
+        "name": "Dock Language Bar to tray",
+        "version": "1.0.0"
       },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8186",
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8267",
       "source": {
-        "sha256": "93b546170660bfaf51bf83d44fc0580fbc8df93909e9b5918048a4f54b4fbe92",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/dfb468143406ed968816120f98cfac65368e4155/mods/keyboard-wheel.wh.cpp"
+        "sha256": "5a1880e1332929bc625f333cb01a51c4b34b8d97d1cc9bc858150967a5cc0500",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/5a8f16a99e8d0c027bf2bf38eec949719fd143ed/mods/langbar-tray-indicator.wh.cpp"
       }
     },
     "lockscreen-background": {
@@ -769,14 +865,14 @@
     },
     "macos-tahoe-minimize": {
       "details": {
-        "defaultSorting": 9,
+        "defaultSorting": 18,
         "published": 1795819503497,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1795819503497,
-        "users": 1
+        "users": 2
       },
       "metadata": {
         "author": "Badalemo",
@@ -891,14 +987,14 @@
     },
     "mosaik": {
       "details": {
-        "defaultSorting": 0,
+        "defaultSorting": 9,
         "published": 1795819503497,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796038968571,
-        "users": 0
+        "users": 1
       },
       "metadata": {
         "author": "laurensanp",
@@ -954,14 +1050,14 @@
     },
     "pause-on-audio": {
       "details": {
-        "defaultSorting": 0,
+        "defaultSorting": 9,
         "published": 1796241344229,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796241344229,
-        "users": 0
+        "users": 1
       },
       "metadata": {
         "author": "pochtaaaa",
@@ -983,14 +1079,14 @@
     },
     "power-plans-tray": {
       "details": {
-        "defaultSorting": 0,
+        "defaultSorting": 9,
         "published": 1796133648853,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
-        "updated": 1796133648853,
-        "users": 0
+        "updated": 1796340707941,
+        "users": 1
       },
       "metadata": {
         "author": "Malice",
@@ -1007,7 +1103,7 @@
       "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8193",
       "source": {
         "sha256": "551323037ce4d5e781fb08f18fc8a32dd9b958f23551b153f07bbf4d1c52394e",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/16532b401093e8db716c4928f2cbcf2b8b71b914/mods/power-plans-tray.wh.cpp"
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/cd1e112ba7a15648d502674e86d460a2fe6fbe3b/mods/power-plans-tray.wh.cpp"
       }
     },
     "razer-mouse-control": {
@@ -1044,14 +1140,14 @@
     },
     "start-orb": {
       "details": {
-        "defaultSorting": 54,
+        "defaultSorting": 63,
         "published": 1795819503497,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
-        "updated": 1795819503497,
-        "users": 6
+        "updated": 1796340707941,
+        "users": 7
       },
       "metadata": {
         "architecture": [
@@ -1069,8 +1165,8 @@
       },
       "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/7858",
       "source": {
-        "sha256": "7b5b58b97ecf1090341002d5f4a75c9cad44bd64dce58f36cbb880227b0079db",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/ea388cccaa71fc4b932dab2ed3477d521fcd7181/mods/start-orb.wh.cpp"
+        "sha256": "ec52ba0b13bff0cb90e90174b62668b9274820b550344309af32834d63e66664",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/09bec04395da4a8cb9340bfb83904a783def4583/mods/start-orb.wh.cpp"
       }
     },
     "start-shutdown-timers": {
@@ -1139,37 +1235,6 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/eeb927f2a0e5c7cc4cb5a8b11500a86443e0d2ac/mods/swipe-for-10start.wh.cpp"
       }
     },
-    "taskbar-auto-hide-system-panels": {
-      "details": {
-        "defaultSorting": 0,
-        "published": 1796241344229,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
-        "trendingSorting": 0,
-        "updated": 1796241344229,
-        "users": 0
-      },
-      "metadata": {
-        "architecture": [
-          "x86-64"
-        ],
-        "author": "Faci Labs",
-        "compilerOptions": "-luser32 -ldwmapi",
-        "description": "Keeps the auto-hidden taskbar shown while the calendar, notifications, quick settings, Widgets or another system panel is open",
-        "github": "https://github.com/FreedomPortal",
-        "include": [
-          "explorer.exe"
-        ],
-        "name": "Taskbar auto-hide: stay up for system panels",
-        "version": "1.2"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8229",
-      "source": {
-        "sha256": "68fee66ac57aab865b406fc6b0f421387d0c611a501531823de55808764ff2bb",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/86af9a1ba23e2b984571cf344997477220ee5f0d/mods/taskbar-auto-hide-system-panels.wh.cpp"
-      }
-    },
     "taskbar-edge-color-match": {
       "details": {
         "defaultSorting": 0,
@@ -1233,38 +1298,6 @@
       "source": {
         "sha256": "fcb2728c22132c28805b93d65dc4a6ae81288d790db3dd9b111d626fb53322ac",
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/92a146a1dfa6d6d580839ce32be520fbaf7bceee/mods/taskbar-extra-scroll-actions.wh.cpp"
-      }
-    },
-    "taskbar-keyboard-layout-flag": {
-      "details": {
-        "defaultSorting": 9,
-        "published": 1795819503497,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
-        "trendingSorting": 0,
-        "updated": 1796241344229,
-        "users": 1
-      },
-      "metadata": {
-        "architecture": [
-          "x86-64"
-        ],
-        "author": "akiyorm",
-        "compilerOptions": "-lgdi32 -lgdiplus -luxtheme -lcomctl32 -lole32 -loleaut32 -lruntimeobject -lversion",
-        "description": "Replaces the Windows taskbar input language and keyboard layout indicator with a country flag.",
-        "github": "https://github.com/akiyorm",
-        "include": [
-          "explorer.exe"
-        ],
-        "license": "MIT",
-        "name": "Taskbar Keyboard Layout Flag",
-        "version": "1.0"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/7663",
-      "source": {
-        "sha256": "f15016991ead336d7c1f8216f26dc37c1ab809af5e6448052baf87c15aaa6542",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/9632d5fbf199229074e45622cbfaa4a928dd67f2/mods/taskbar-keyboard-layout-flag.wh.cpp"
       }
     },
     "taskbar-live-hud-radar-fork": {
@@ -1387,14 +1420,14 @@
     },
     "taskbar-weather-open-meteo": {
       "details": {
-        "defaultSorting": 40,
+        "defaultSorting": 50,
         "published": 1796018153433,
         "rating": 10,
-        "ratingBreakdown": [0, 0, 0, 0, 2],
-        "ratingUsers": 2,
+        "ratingBreakdown": [0, 0, 0, 0, 3],
+        "ratingUsers": 3,
         "trendingSorting": 0,
         "updated": 1796018153433,
-        "users": 4
+        "users": 5
       },
       "metadata": {
         "author": "SH4DOWSIX",
@@ -1474,37 +1507,6 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/3b284d718598ae924d4af8f3af3959f4e5c46d47/mods/titlebar-opacity-button.wh.cpp"
       }
     },
-    "tray-icon-end-task": {
-      "details": {
-        "defaultSorting": 0,
-        "published": 1796241344229,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
-        "trendingSorting": 0,
-        "updated": 1796241344229,
-        "users": 0
-      },
-      "metadata": {
-        "architecture": [
-          "x86-64"
-        ],
-        "author": "SammySco",
-        "compilerOptions": "-lshell32",
-        "description": "End the app behind a system tray icon with a modifier + middle click (Ctrl+Shift by default), including icons in the hidden icons flyout",
-        "github": "https://github.com/SammySco",
-        "include": [
-          "explorer.exe"
-        ],
-        "name": "Tray icon End task",
-        "version": "1.0.0"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8243",
-      "source": {
-        "sha256": "89779956a0ac8830b73f0232093a85c7444ceb020e256961452d21fd79a67937",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/a47f56a1b103ad968b60b589231cc297b4267b1b/mods/tray-icon-end-task.wh.cpp"
-      }
-    },
     "virtual-desktop-wallpaper-switch": {
       "details": {
         "defaultSorting": 9,
@@ -1513,7 +1515,7 @@
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
-        "updated": 1796018153433,
+        "updated": 1796340707941,
         "users": 1
       },
       "metadata": {
@@ -1531,8 +1533,36 @@
       },
       "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/7733",
       "source": {
-        "sha256": "d51317225ab6cea7eeab14e27975e1b2fab396cd64b9459d246f47b926807827",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/38fd119b55773e397468e7cb4dd69b349da7cccf/mods/virtual-desktop-wallpaper-switch.wh.cpp"
+        "sha256": "3fba8fdc35a92e00f400d157508fbd5f85d3c86090c1054639ca0d63ba3edfa8",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/c533a1648584076ac7826e561396dc96e22cfa0f/mods/virtual-desktop-wallpaper-switch.wh.cpp"
+      }
+    },
+    "vista-tray-flyouts": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796340707941,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796340707941,
+        "users": 0
+      },
+      "metadata": {
+        "author": "chartersamster",
+        "compilerOptions": "-lole32 -loleaut32 -luuid -lgdi32 -lmsimg32 -luser32 -lshcore -lpowrprof -lshlwapi -lruntimeobject",
+        "description": "Hover tooltips for system tray icons from Windows Vista",
+        "github": "https://github.com/notalocalmoderator",
+        "include": [
+          "explorer.exe"
+        ],
+        "name": "Windows Vista-styled Systray Tooltips",
+        "version": "1.0.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8269",
+      "source": {
+        "sha256": "cdb1f3f8fd910e02b1239d7aec037eef0f485991cf4972e383bc7faf71811bc4",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/4f1dfd68182f00d31055c9d32872604fb79d7d1b/mods/vista-tray-flyouts.wh.cpp"
       }
     },
     "voicemeeter-auto-output-select": {
@@ -1566,14 +1596,14 @@
     },
     "win10vd-in-win11vd": {
       "details": {
-        "defaultSorting": 30,
+        "defaultSorting": 40,
         "published": 1796018153433,
         "rating": 10,
         "ratingBreakdown": [0, 0, 0, 0, 1],
         "ratingUsers": 1,
         "trendingSorting": 0,
         "updated": 1796018153433,
-        "users": 3
+        "users": 4
       },
       "metadata": {
         "architecture": [
@@ -1596,14 +1626,14 @@
     },
     "win7-default-programs-applet-restorer": {
       "details": {
-        "defaultSorting": 27,
+        "defaultSorting": 50,
         "published": 1795819503497,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
+        "rating": 10,
+        "ratingBreakdown": [0, 0, 0, 0, 1],
+        "ratingUsers": 1,
         "trendingSorting": 0,
         "updated": 1796018153433,
-        "users": 3
+        "users": 5
       },
       "metadata": {
         "architecture": [
@@ -1623,34 +1653,6 @@
       "source": {
         "sha256": "d84624ed45a43218f03577164588c6f5e1c7480728ee9665990f16ae7b1bca0b",
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/6ff30034eaa328344cf37a548a4c804360f954b4/mods/win7-default-programs-applet-restorer.wh.cpp"
-      }
-    },
-    "window-edge-autohide": {
-      "details": {
-        "defaultSorting": 18,
-        "published": 1796018153433,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
-        "trendingSorting": 0,
-        "updated": 1796018153433,
-        "users": 2
-      },
-      "metadata": {
-        "author": "Molko",
-        "compilerOptions": "-ldwmapi -lshcore",
-        "description": "Dock the focused window to a screen edge, where it hides until you hover the thin strip it leaves",
-        "github": "https://github.com/roeseth",
-        "include": [
-          "windhawk.exe"
-        ],
-        "name": "Window Edge Auto-Hide",
-        "version": "1.0.1"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8061",
-      "source": {
-        "sha256": "756c5025bdf790169d007de3e8ad44da679d12f9f1f0a448b21bae37af3cdf6a",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/5ad6a90d7e755fa691b171cd3ae5dad389e75fa7/mods/window-edge-autohide.wh.cpp"
       }
     },
     "windows-11-lock-screen-styler": {
@@ -1692,7 +1694,7 @@
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
-        "updated": 1796018153433,
+        "updated": 1796340707941,
         "users": 1
       },
       "metadata": {
@@ -1710,7 +1712,7 @@
       "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8113",
       "source": {
         "sha256": "830fc48d8e96b92cb1b6a560c0bdba407db32375595952c90981b050acf82d8f",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/bbf6649bd79157fd3d47b9b5d58f758c3705ef10/mods/windows-anytime-upgrade-restorer.wh.cpp"
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/4e9458f98c7cb86ddcf47d9bd504e32aad0215b7/mods/windows-anytime-upgrade-restorer.wh.cpp"
       }
     },
     "windows11-app-specific-taskbar-hider": {
