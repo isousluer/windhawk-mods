@@ -91,14 +91,14 @@
     },
     "classic-charging-animation": {
       "details": {
-        "defaultSorting": 27,
+        "defaultSorting": 36,
         "published": 1795929693303,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1795929693303,
-        "users": 3
+        "users": 4
       },
       "metadata": {
         "author": "mamt104",
@@ -152,14 +152,14 @@
     },
     "command-palette-logo": {
       "details": {
-        "defaultSorting": 9,
+        "defaultSorting": 18,
         "published": 1795819503497,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1795819503497,
-        "users": 1
+        "users": 2
       },
       "metadata": {
         "architecture": [
@@ -180,35 +180,6 @@
       "source": {
         "sha256": "4544dc687bf73a3b4ada0dee67b86ecbccb34fae62fe1e0a3191de7ce9f89cf9",
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/f3530cda755555d0b5ed061966a24d6fa4101ee1/mods/command-palette-logo.wh.cpp"
-      }
-    },
-    "desktop-calendar": {
-      "details": {
-        "defaultSorting": 10,
-        "published": 1796018153433,
-        "rating": 10,
-        "ratingBreakdown": [0, 0, 0, 0, 1],
-        "ratingUsers": 1,
-        "trendingSorting": 0,
-        "updated": 1796241344229,
-        "users": 1
-      },
-      "metadata": {
-        "author": "SharkIT-sys",
-        "compilerOptions": "-lgdi32 -luser32 -lwinhttp -lshell32",
-        "description": "Calendars and events on your desktop",
-        "github": "https://github.com/SharkIT-sys",
-        "include": [
-          "windhawk.exe"
-        ],
-        "license": "MIT",
-        "name": "Desktop Calendar",
-        "version": "1.0"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8095",
-      "source": {
-        "sha256": "557ec195aee0076381e21cfb0cce78ca4f1c17bf66d9338c5411c150b458bc79",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/a550d3fb720d6ed7bca7b63d3ed42da64c018215/mods/desktop-calendar.wh.cpp"
       }
     },
     "desktop-column-anchor": {
@@ -248,14 +219,14 @@
     },
     "desktop-shortcut-cleaner": {
       "details": {
-        "defaultSorting": 9,
+        "defaultSorting": 20,
         "published": 1795819503497,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
+        "rating": 10,
+        "ratingBreakdown": [0, 0, 0, 0, 1],
+        "ratingUsers": 1,
         "trendingSorting": 0,
         "updated": 1795819503497,
-        "users": 1
+        "users": 2
       },
       "metadata": {
         "architecture": [
@@ -369,14 +340,14 @@
     },
     "dwm-center-titlebar-text": {
       "details": {
-        "defaultSorting": 18,
+        "defaultSorting": 45,
         "published": 1796241344229,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796241344229,
-        "users": 2
+        "users": 5
       },
       "metadata": {
         "architecture": [
@@ -492,14 +463,14 @@
     },
     "everything-explorer-search": {
       "details": {
-        "defaultSorting": 0,
+        "defaultSorting": 27,
         "published": 1796340707941,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796340707941,
-        "users": 0
+        "users": 3
       },
       "metadata": {
         "architecture": [
@@ -693,14 +664,14 @@
     },
     "fast-wallpaper-switcher": {
       "details": {
-        "defaultSorting": 18,
+        "defaultSorting": 9,
         "published": 1796018153433,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796018153433,
-        "users": 2
+        "users": 1
       },
       "metadata": {
         "author": "sarthakaksh",
@@ -721,16 +692,47 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/2fd5e45b708558da3c131c8de2d123c367720241/mods/fast-wallpaper-switcher.wh.cpp"
       }
     },
+    "fences-smooth-page-swipe": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796388331717,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796388331717,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "amd64"
+        ],
+        "author": "Helgi",
+        "compilerOptions": "-ldwmapi",
+        "description": "Makes Stardock Fences 7 desktop page swipes smooth: frames timed to the monitor refresh, fences glide instead of repainting every step",
+        "github": "https://github.com/Veskomenas",
+        "include": [
+          "explorer.exe"
+        ],
+        "name": "Fences Smooth Page Swipe",
+        "version": "1.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8315",
+      "source": {
+        "sha256": "175b17641e7bee1e8aa9c4cc2671b05d1147ff60c3e9094d5136c5b4100ac062",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/ae2ae04fae8d6f76b2fba5991c3f0e2e9692c80f/mods/fences-smooth-page-swipe.wh.cpp"
+      }
+    },
     "file-dialog-explorer-folders": {
       "details": {
-        "defaultSorting": 50,
+        "defaultSorting": 40,
         "published": 1796133648853,
         "rating": 10,
         "ratingBreakdown": [0, 0, 0, 0, 1],
         "ratingUsers": 1,
         "trendingSorting": 0,
         "updated": 1796133648853,
-        "users": 5
+        "users": 4
       },
       "metadata": {
         "author": "Mulhamx4",
@@ -753,14 +755,14 @@
     },
     "kde-style-hot-corners": {
       "details": {
-        "defaultSorting": 0,
+        "defaultSorting": 9,
         "published": 1796241344229,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796241344229,
-        "users": 0
+        "users": 1
       },
       "metadata": {
         "author": "Soham",
@@ -905,14 +907,14 @@
     },
     "macos-tahoe-spotlight": {
       "details": {
-        "defaultSorting": 9,
+        "defaultSorting": 0,
         "published": 1795819503497,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1795819503497,
-        "users": 1
+        "users": 0
       },
       "metadata": {
         "author": "Badalemo",
@@ -1024,14 +1026,14 @@
     },
     "new-menu": {
       "details": {
-        "defaultSorting": 18,
+        "defaultSorting": 27,
         "published": 1795929693303,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1795929693303,
-        "users": 2
+        "users": 3
       },
       "metadata": {
         "author": "isousluer",
@@ -1054,14 +1056,14 @@
     },
     "pause-on-audio": {
       "details": {
-        "defaultSorting": 9,
+        "defaultSorting": 18,
         "published": 1796241344229,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796241344229,
-        "users": 1
+        "users": 2
       },
       "metadata": {
         "author": "pochtaaaa",
@@ -1110,6 +1112,39 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/cd1e112ba7a15648d502674e86d460a2fe6fbe3b/mods/power-plans-tray.wh.cpp"
       }
     },
+    "quick-settings-extra-dim": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796388331717,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796388331717,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "DoubleCrunch",
+        "compilerOptions": "-ladvapi32 -lcomctl32 -lgdi32 -lole32 -loleaut32 -lruntimeobject -luuid",
+        "description": "Adds a display dimming slider and an on/off button below the volume slider.",
+        "github": "https://github.com/Double-Crunch",
+        "include": [
+          "ShellHost.exe",
+          "explorer.exe"
+        ],
+        "license": "MIT",
+        "name": "Extra Dim in Quick Settings",
+        "version": "1.5"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8310",
+      "source": {
+        "sha256": "cea100f976833b40dfaa7e93527ab0df10f524cc985358b5fadce022645dda5b",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/a6f55fb33fbfcdaa61f47f55860615a81e2bdba6/mods/quick-settings-extra-dim.wh.cpp"
+      }
+    },
     "razer-mouse-control": {
       "details": {
         "defaultSorting": 0,
@@ -1142,6 +1177,67 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/1e1b6c403eb6ae38320b6902d44e72639f02624c/mods/razer-mouse-control.wh.cpp"
       }
     },
+    "set-default-app-volume": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796388331717,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796388331717,
+        "users": 0
+      },
+      "metadata": {
+        "author": "chokky",
+        "compilerOptions": "-lole32 -lshlwapi",
+        "description": "Sets a default volume for programs when they start playing audio, instead of 100%. Choose which programs and output devices it applies to.",
+        "github": "https://github.com/chokkyAU",
+        "include": [
+          "windhawk.exe"
+        ],
+        "license": "MIT",
+        "name": "Set Default App Volume",
+        "version": "1.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8288",
+      "source": {
+        "sha256": "a2164d989a7e102f725f1490a3e58c7adc7c190018ce6becd07ccf79cc4e2b29",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/fb9744584fcf2d2d0fe4027ab6f069bddf55c7e0/mods/set-default-app-volume.wh.cpp"
+      }
+    },
+    "skyglass-live-weather": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1796388331717,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1796388331717,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "EvZem",
+        "compilerOptions": "-ld2d1 -ldwrite -ldcomp -ld3d11 -ldxgi -ldwmapi -lole32 -lruntimeobject -lwindowsapp -luser32 -lgdi32 -lpowrprof",
+        "description": "A living sky in your taskbar: real-time weather, sun and moon behind your icons, and a beautiful forecast panel",
+        "github": "https://github.com/EvZem1",
+        "include": [
+          "explorer.exe"
+        ],
+        "license": "MIT",
+        "name": "Skyglass — Live Weather Taskbar",
+        "version": "1.0.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8207",
+      "source": {
+        "sha256": "7ed1208067cf712ddcabea6c98e635958c9ec599b846f4acea666e87e46d4a3b",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/7a9220dd66224fd81928efd8e6ebdf7a00662eea/mods/skyglass-live-weather.wh.cpp"
+      }
+    },
     "start-orb": {
       "details": {
         "defaultSorting": 63,
@@ -1171,38 +1267,6 @@
       "source": {
         "sha256": "ec52ba0b13bff0cb90e90174b62668b9274820b550344309af32834d63e66664",
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/09bec04395da4a8cb9340bfb83904a783def4583/mods/start-orb.wh.cpp"
-      }
-    },
-    "start-shutdown-timers": {
-      "details": {
-        "defaultSorting": 0,
-        "published": 1796241344229,
-        "rating": 0,
-        "ratingBreakdown": [0, 0, 0, 0, 0],
-        "ratingUsers": 0,
-        "trendingSorting": 0,
-        "updated": 1796241344229,
-        "users": 0
-      },
-      "metadata": {
-        "architecture": [
-          "x86-64"
-        ],
-        "author": "DoubleCrunch",
-        "compilerOptions": "-ladvapi32 -lcomctl32 -lole32 -loleaut32 -lruntimeobject -lshell32 -luserenv",
-        "description": "Right-click the Windows 11 Start menu power button to schedule a shutdown.",
-        "github": "https://github.com/Double-Crunch",
-        "include": [
-          "StartMenuExperienceHost.exe",
-          "explorer.exe"
-        ],
-        "name": "Start Menu Shutdown Timers",
-        "version": "1.9"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/8178",
-      "source": {
-        "sha256": "9f06c2de5773d39b2ee30554c1cab4d8b9ed64490f8c07f1e5ea26f73bd4e33f",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/db213d7c1a7681cf24bf0f951f42b37edbdbb47d/mods/start-shutdown-timers.wh.cpp"
       }
     },
     "swipe-for-10start": {
@@ -1603,14 +1667,14 @@
     },
     "win10vd-in-win11vd": {
       "details": {
-        "defaultSorting": 40,
+        "defaultSorting": 50,
         "published": 1796018153433,
         "rating": 10,
         "ratingBreakdown": [0, 0, 0, 0, 1],
         "ratingUsers": 1,
         "trendingSorting": 0,
         "updated": 1796018153433,
-        "users": 4
+        "users": 5
       },
       "metadata": {
         "architecture": [
@@ -1629,37 +1693,6 @@
       "source": {
         "sha256": "8aca7f86121a6844747d442a1459f71ea6a230726a453e6eaa0eef176fb26b51",
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/380e3914cae8d18419fb796b96682ef555f702b7/mods/win10vd-in-win11vd.wh.cpp"
-      }
-    },
-    "win7-default-programs-applet-restorer": {
-      "details": {
-        "defaultSorting": 50,
-        "published": 1795819503497,
-        "rating": 10,
-        "ratingBreakdown": [0, 0, 0, 0, 1],
-        "ratingUsers": 1,
-        "trendingSorting": 0,
-        "updated": 1796018153433,
-        "users": 5
-      },
-      "metadata": {
-        "architecture": [
-          "x86-64"
-        ],
-        "author": "babamohammed",
-        "compilerOptions": "-lwinhttp -lole32 -loleaut32 -lshell32 -lshlwapi -luuid -lcomctl32 -lbcrypt -ladvapi32",
-        "description": "This mod restores the classic Default Programs Control Panel pages on Windows 10 and 11",
-        "github": "https://github.com/babamohammed2022",
-        "include": [
-          "explorer.exe"
-        ],
-        "name": "Windows 7 Default Programs Restorer",
-        "version": "1.0.0"
-      },
-      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/7966",
-      "source": {
-        "sha256": "d84624ed45a43218f03577164588c6f5e1c7480728ee9665990f16ae7b1bca0b",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/6ff30034eaa328344cf37a548a4c804360f954b4/mods/win7-default-programs-applet-restorer.wh.cpp"
       }
     },
     "windows-11-lock-screen-styler": {
@@ -1695,14 +1728,14 @@
     },
     "windows-anytime-upgrade-restorer": {
       "details": {
-        "defaultSorting": 9,
+        "defaultSorting": 18,
         "published": 1796018153433,
         "rating": 0,
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
         "updated": 1796340707941,
-        "users": 1
+        "users": 2
       },
       "metadata": {
         "author": "RandomGuy5747",
